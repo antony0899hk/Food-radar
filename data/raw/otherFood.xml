@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-11-28</GENERATION_DATE>
+  <GENERATION_DATE>2026-11-29</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -7246,15 +7246,6 @@
       <ADR>九龍觀塘駿業里6號富利工業大廈A座地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-12</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FE</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2551300127</LICNO>
-      <SS>新匯聚餐廳小廚</SS>
-      <ADR>九龍觀塘 成業街15-17號成運工業大廈1樓1室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FE</TYPE>
@@ -48695,15 +48686,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
-      <LICNO>2911811757</LICNO>
-      <SS>盛康(亞洲)有限公司</SS>
-      <ADR>香港柴灣康民街2號 康民工業中心3樓11室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>11</DIST>
       <LICNO>2911811775</LICNO>
       <SS>響丼丼</SS>
       <ADR>香港柴灣柴灣道350號 樂軒臺地下101號鋪</ADR>
@@ -57601,15 +57583,6 @@
       <ADR>新界沙田火炭坳背灣街37-39號峯達工業大廈4樓13室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-25</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>97</DIST>
-      <LICNO>2997813403</LICNO>
-      <SS>曉晨日本食品有限公司</SS>
-      <ADR>新界沙田火炭山尾街43-47號環球工業中心10樓6室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -92048,15 +92021,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>98</DIST>
-      <LICNO>2998803922</LICNO>
-      <SS>儷晴公司</SS>
-      <ADR>新界西貢福民路41號西貢鄧肇堅運動場小食亭</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>98</DIST>
       <LICNO>2998803940</LICNO>
       <SS>fusion</SS>
       <ADR>新界西貢將軍澳景嶺路8號都會駅商場 2樓L2-S01,L2-046&amp;047鋪14號檔</ADR>
@@ -100387,15 +100351,6 @@
       <ADR>九龍牛頭角樂華(北)邨樂華商場3樓313號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951814101</LICNO>
-      <SS>興發熟食</SS>
-      <ADR>九龍觀塘協和街33號裕民坊商場1樓1B11鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -119246,15 +119201,6 @@
     <LP>
       <TYPE>FP</TYPE>
       <DIST>52</DIST>
-      <LICNO>3652801618</LICNO>
-      <SS>浩源鮮魚</SS>
-      <ADR>九龍九龍城晴朗商場街市1樓M01號檔</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>52</DIST>
       <LICNO>3652801645</LICNO>
       <SS>TASTE</SS>
       <ADR>九龍紅磡黃埔花園第12期地庫1樓B2號鋪1,2號檔及部份</ADR>
@@ -120970,15 +120916,6 @@
       <ADR>新界元朗天水圍天慈邨天慈商場一樓101及102號鋪(部份)</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>94</DIST>
-      <LICNO>3694802361</LICNO>
-      <SS>力拓優鮮肉食</SS>
-      <ADR>新界元朗洪水橋洪元路1號洪福邨洪福街市地下34號檔</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
@@ -143632,15 +143569,6 @@
       <ADR>香港大嶼山東涌迎康街6號東環地下G07-09部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-08-10</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>17</DIST>
-      <LICNO>3617800672</LICNO>
-      <SS>壹天海鮮</SS>
-      <ADR>新界東涌富東街6號 富東邨商業/停車場大樓(又名富東廣場) 街市地下M42號檔</ADR>
-      <INFO>#S</INFO>
-      <EXPDATE>2026-11-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
