@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-11-29</GENERATION_DATE>
+  <GENERATION_DATE>2026-11-30</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -18554,15 +18554,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>52</DIST>
-      <LICNO>4952810803</LICNO>
-      <SS>PUNJAB CURRY HOUSE</SS>
-      <ADR>九龍土瓜灣馬頭角道50號迎豐地下18號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>52</DIST>
       <LICNO>4952810812</LICNO>
       <SS>(沒有記錄)</SS>
       <ADR>九龍啟德承豐道短期租約編號STTKE0066項下 處所(3B區)第15街04棟地下G01-G02鋪A部份</ADR>
@@ -24472,15 +24463,6 @@
       <ADR>新界天水圍天華路33及39號天悅邨 T TOWN  NORTH 地下 T TOWN 街市 T-TT1008 號舖(後部份)</ADR>
       <INFO></INFO>
       <EXPDATE>2027-10-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>94</DIST>
-      <LICNO>4994813534</LICNO>
-      <SS>可口腸粉</SS>
-      <ADR>新界天水圍天瑞路71,73,75及77號 天澤邨商業大樓(又稱天澤商場)地下街市TC8號檔位</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -63203,15 +63185,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>61</DIST>
-      <LICNO>2961814593</LICNO>
-      <SS>尋福記</SS>
-      <ADR>九龍紅磡都會道6號置富都會8樓FS08鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>61</DIST>
       <LICNO>2961814609</LICNO>
       <SS>三尖外賣煲仔飯</SS>
       <ADR>九龍南京街6, 6A, 6B, 6C號及 白加士街86-90號百達大廈地下A2及A3舖</ADR>
@@ -78125,24 +78098,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
-      <LICNO>2992808660</LICNO>
-      <SS>民信食品有限公司</SS>
-      <ADR>新界荃灣德士古道72-76號興業中心5樓2室主要部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
-      <LICNO>2992808679</LICNO>
-      <SS>Joy Yield Limited</SS>
-      <ADR>新界荃灣柴灣角街83-93號榮興工業大廈18樓13室</ADR>
-      <INFO>#J</INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
       <LICNO>2992808688</LICNO>
       <SS>豐盛凍肉食品有限公司</SS>
       <ADR>新界荃灣國瑞路88號新豐中心地下10號鋪</ADR>
@@ -81235,15 +81190,6 @@
       <ADR>新界荃灣海壩街97-101號大河道30,32,34及38號 荃興徑2-8號昌泰大廈地下7A號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-16</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
-      <LICNO>4992813512</LICNO>
-      <SS>健康工房(食品製造)</SS>
-      <ADR>新界荃灣半山街10-16號富華工業大廈 13樓B室部分</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -86315,15 +86261,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>91</DIST>
-      <LICNO>2991810110</LICNO>
-      <SS>大街美食/人人有飯開</SS>
-      <ADR>新界葵芳興芳路204號葵芳滙地下G05B舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>91</DIST>
       <LICNO>2991810138</LICNO>
       <SS>幸福手作食品有限公司</SS>
       <ADR>新界葵涌梨木道32-50號金運工業大廈二座12樓H1室</ADR>
@@ -89119,15 +89056,6 @@
       <ADR>新界葵涌華星街8號華達工業中心B座5樓16室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-30</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>91</DIST>
-      <LICNO>2991814316</LICNO>
-      <SS>明新工業有限公司</SS>
-      <ADR>新界葵涌葵德街15-33號葵德工業中心2座2樓G室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -96499,15 +96427,6 @@
       <ADR>九龍觀塘巧明街105號 好運工業大廈7樓D室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-18</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951805936</LICNO>
-      <SS>漁八．壽司</SS>
-      <ADR>九龍觀塘九龍灣宏光道80號 麗晶花園麗晶商場及停車場地下G6鋪</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -125092,15 +125011,6 @@
       <ADR>新界大埔 大光里10-22號  大運大廈 地下 E舖部份</ADR>
       <INFO>#G#R</INFO>
       <EXPDATE>2027-10-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>95</DIST>
-      <LICNO>4695802473</LICNO>
-      <SS>豬哥哥</SS>
-      <ADR>新界大埔富善街58號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
