@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-04</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-05</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -643,6 +643,15 @@
     </LP>
     <LP>
       <TYPE>FB</TYPE>
+      <DIST>94</DIST>
+      <LICNO>2194800361</LICNO>
+      <SS>銘聯國際有限公司</SS>
+      <ADR>新界元朗康業街19號萬輝工業中心6樓9-10室(A部份)</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-02</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FB</TYPE>
       <DIST>96</DIST>
       <LICNO>2196000053</LICNO>
       <SS>谷麥</SS>
@@ -874,6 +883,15 @@
       <ADR>新界大埔安邦路9號 大埔購物中心第6期 1樓 527-530 號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-09-19</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FB</TYPE>
+      <DIST>95</DIST>
+      <LICNO>2195000232</LICNO>
+      <SS>名都餅店</SS>
+      <ADR>新界大埔大埔廣場第一層9號舖</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-22</EXPDATE>
     </LP>
     <LP>
       <TYPE>FB</TYPE>
@@ -2529,7 +2547,7 @@
       <SS>超記金牌麵包公司</SS>
       <ADR>新界荃灣柴灣角街83-93號榮興工業大廈3樓3室</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-08</EXPDATE>
+      <EXPDATE>2027-12-08</EXPDATE>
     </LP>
     <LP>
       <TYPE>FB</TYPE>
@@ -5342,6 +5360,15 @@
     <LP>
       <TYPE>FE</TYPE>
       <DIST>11</DIST>
+      <LICNO>2511800166</LICNO>
+      <SS>合隆社</SS>
+      <ADR>香港筲箕灣 望隆街1號 合隆工業大廈地下5-11號鋪</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-03</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FE</TYPE>
+      <DIST>11</DIST>
       <LICNO>2511800175</LICNO>
       <SS>AGE CUISINE EXPRESS</SS>
       <ADR>香港鰂魚涌英皇道1065號 東達中心11樓1105室A部份</ADR>
@@ -5688,7 +5715,7 @@
       <SS>(沒有記錄)</SS>
       <ADR>新界沙田火炭坳背灣街2-12號威力工業中心地下底層G3鋪 (大部分)</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-16</EXPDATE>
+      <EXPDATE>2027-12-16</EXPDATE>
     </LP>
     <LP>
       <TYPE>FE</TYPE>
@@ -6193,6 +6220,15 @@
       <ADR>新界荃灣沙咀道381-389號 榮亞工業大厦地下A7號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-05</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FE</TYPE>
+      <DIST>92</DIST>
+      <LICNO>2592800167</LICNO>
+      <SS>美景食工場</SS>
+      <ADR>新界荃灣柴灣角街83-93號榮興工業大廈 地下4號舖</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-19</EXPDATE>
     </LP>
     <LP>
       <TYPE>FE</TYPE>
@@ -7835,6 +7871,15 @@
     <LP>
       <TYPE>FE</TYPE>
       <DIST>51</DIST>
+      <LICNO>2551801091</LICNO>
+      <SS>余白</SS>
+      <ADR>九龍觀塘興業街19號明生工業大廈8樓前座部分</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-03</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FE</TYPE>
+      <DIST>51</DIST>
       <LICNO>2551801107</LICNO>
       <SS>境</SS>
       <ADR>九龍觀塘開源道54號豐利中心509室</ADR>
@@ -9428,15 +9473,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>18</DIST>
-      <LICNO>2918803441</LICNO>
-      <SS>PURPLE COW</SS>
-      <ADR>香港中環新填地4號碼頭K2鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>18</DIST>
       <LICNO>2918803478</LICNO>
       <SS>La Terrazza Pizzeria</SS>
       <ADR>香港西營盤西邊街19至29號永祥大廈地下4號鋪</ADR>
@@ -9626,11 +9662,11 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>18</DIST>
-      <LICNO>2918803973</LICNO>
-      <SS>27 KEBAB HOUSE LIMITED</SS>
-      <ADR>香港中環荷李活道27號地庫D及E舖</ADR>
+      <LICNO>2918803955</LICNO>
+      <SS>茶大椰</SS>
+      <ADR>香港西區皇后大道中378號福陞閣地下22號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
+      <EXPDATE>2027-11-24</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -11885,15 +11921,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>18</DIST>
-      <LICNO>2918810364</LICNO>
-      <SS>WET TACO</SS>
-      <ADR>香港中環荷李活道45號地庫</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>18</DIST>
       <LICNO>2918810373</LICNO>
       <SS>Sbakery by Mama Soo</SS>
       <ADR>香港上環太平山街22,22A,24及24A 太平樓地下B舖</ADR>
@@ -13248,7 +13275,7 @@
       <SS>SILK TEA</SS>
       <ADR>香港山頂山頂道128號凌霄閣地下G02鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-02-09</EXPDATE>
+      <EXPDATE>2028-02-09</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -13596,7 +13623,7 @@
       <TYPE>FF</TYPE>
       <DIST>18</DIST>
       <LICNO>2918812652</LICNO>
-      <SS>Kidsbay Fresh</SS>
+      <SS>蛋白質料理研究所</SS>
       <ADR>香港上環永樂街148號 南和行大廈1樓B部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-09-13</EXPDATE>
@@ -14193,7 +14220,7 @@
       <SS>意</SS>
       <ADR>九龍土瓜灣馬頭圍道216號地下</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-18</EXPDATE>
+      <EXPDATE>2027-12-18</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -21110,15 +21137,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>94</DIST>
-      <LICNO>2994806659</LICNO>
-      <SS>橘 ‧ Morning</SS>
-      <ADR>新界元朗朗屏邨朗屏商場M樓街市12號檔</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-03-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>94</DIST>
       <LICNO>2994806668</LICNO>
       <SS>Chateraise</SS>
       <ADR>新界元朗朗逸路9號 形點I一樓1013-1015及1018-1020號鋪 YOHO-11-002單位</ADR>
@@ -22388,6 +22406,15 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>94</DIST>
+      <LICNO>2994809278</LICNO>
+      <SS>銘展有限公司</SS>
+      <ADR>新界元朗康業街19號萬輝工業中心六樓9-10室(B部份)</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-02</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>94</DIST>
       <LICNO>2994809296</LICNO>
       <SS>花斑茶舍</SS>
       <ADR>新界元朗鳳琴街22號金龍樓地下20B號鋪</ADR>
@@ -22842,7 +22869,7 @@
       <SS>圓師奶</SS>
       <ADR>新界元朗洪水橋盈福街11號洪福樓地下B號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-02-08</EXPDATE>
+      <EXPDATE>2028-02-08</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -24170,6 +24197,15 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>94</DIST>
+      <LICNO>2994812083</LICNO>
+      <SS>DROOL FROYO (YUEN LONG)</SS>
+      <ADR>新界元朗鳳攸北街5-7號順豐大廈地下 1號鋪(主部份)</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-01</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>94</DIST>
       <LICNO>2994812092</LICNO>
       <SS>珍珍泰國菜</SS>
       <ADR>新界天水圍天華路33及39號 天悅邨T TOWN NORTH 地下 T TOWN 街市T-TT1002檔</ADR>
@@ -24760,6 +24796,15 @@
       <ADR>新界上水 唐公嶺村第100約 第1042號地段</ADR>
       <INFO></INFO>
       <EXPDATE>2027-09-30</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>96</DIST>
+      <LICNO>2996000228</LICNO>
+      <SS>OK 便利店</SS>
+      <ADR>新界粉嶺 嘉福邨嘉福商場 地下6號舖小部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -26105,15 +26150,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>96</DIST>
-      <LICNO>2996803131</LICNO>
-      <SS>313</SS>
-      <ADR>新界粉嶺安居街30號新寧中心2樓15室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>96</DIST>
       <LICNO>2996803159</LICNO>
       <SS>包點料理</SS>
       <ADR>新界粉嶺聯和墟和豐街53號地下</ADR>
@@ -27351,7 +27387,7 @@
       <SS>洪記</SS>
       <ADR>鴨脷洲大街108號地下後部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
+      <EXPDATE>2027-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -27387,7 +27423,7 @@
       <SS>7-11便利店</SS>
       <ADR>香港鴨脷洲 海怡半島西商場地下G47號舖B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-13</EXPDATE>
+      <EXPDATE>2028-01-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -28485,7 +28521,7 @@
       <SS>SUPERHELPER LIMITED</SS>
       <ADR>香港黃竹坑道49號得力工業大廈14樓A室</ADR>
       <INFO>#G#H</INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
+      <EXPDATE>2027-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -30654,7 +30690,7 @@
       <SS>TRIPLE COFFEE &amp; SWEETS</SS>
       <ADR>新界大埔大埔市第10號地段 大埔廣場第一層59號(部份)及A60 號舖</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-17</EXPDATE>
+      <EXPDATE>2028-01-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -34101,7 +34137,7 @@
       <SS>7-11</SS>
       <ADR>屯門井財街15號金銘大廈地下21舖(部分)</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-25</EXPDATE>
+      <EXPDATE>2028-01-25</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -36063,7 +36099,7 @@
       <SS>宏豐凍肉有限公司</SS>
       <ADR>新界屯門新安街14號成安工業大廈1樓</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-17</EXPDATE>
+      <EXPDATE>2027-12-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -36369,7 +36405,7 @@
       <SS>麥記大排檔</SS>
       <ADR>新界屯門 屯門鄉事會路112-140號  GOGO MALL  1樓 64號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -37980,7 +38016,7 @@
       <SS>新世代餐飲服務有限公司</SS>
       <ADR>新界屯門天后路18號南豐工業城1座2樓3室</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-19</EXPDATE>
+      <EXPDATE>2028-01-19</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -40500,7 +40536,7 @@
       <SS>西樹泡芙</SS>
       <ADR>九龍旺角地鐵站11號舖</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -42170,6 +42206,15 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>62</DIST>
+      <LICNO>2962807385</LICNO>
+      <SS>慧食猫</SS>
+      <ADR>九龍旺角彌敦道688號旺角中心一期一樓F85號鋪</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-20</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>62</DIST>
       <LICNO>2962807400</LICNO>
       <SS>迷客夏</SS>
       <ADR>九龍旺角西洋菜街南1A號百寶利商業中心地下12號舖</ADR>
@@ -43515,7 +43560,7 @@
       <SS>名都餅店</SS>
       <ADR>九龍旺角太子道西157號別樹華軒地下15號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-12</EXPDATE>
+      <EXPDATE>2028-01-12</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -44605,6 +44650,15 @@
       <ADR>九龍旺角彌敦道700號 T.O.P. SHOPPING MALL 3樓 311A號舖小部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-05-29</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>62</DIST>
+      <LICNO>4962814066</LICNO>
+      <SS>知味(小食)</SS>
+      <ADR>九龍旺角豉油街50號 富達大廈地下3B</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -46049,11 +46103,11 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
-      <LICNO>2911805554</LICNO>
-      <SS>瑛典小食</SS>
-      <ADR>香港西灣河筲箕灣道57-87號太安樓地下9A3舖</ADR>
+      <LICNO>2911805536</LICNO>
+      <SS>V8 美食軒</SS>
+      <ADR>香港柴灣豐業街12號啓力工業中心B座7樓B11及B13室</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
+      <EXPDATE>2027-12-03</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -47247,7 +47301,7 @@
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
       <LICNO>2911809015</LICNO>
-      <SS>TASTE</SS>
+      <SS>PARKnSHOP</SS>
       <ADR>香港北角英皇道500號 港運城商場地庫B05號舖1號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-04</EXPDATE>
@@ -47256,7 +47310,7 @@
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
       <LICNO>2911809024</LICNO>
-      <SS>TASTE</SS>
+      <SS>PARKnSHOP</SS>
       <ADR>香港北角英皇道500號 港運城商場地庫B05號舖5號檔</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-07-05</EXPDATE>
@@ -47292,7 +47346,7 @@
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
       <LICNO>2911809079</LICNO>
-      <SS>TASTE</SS>
+      <SS>PARKnSHOP</SS>
       <ADR>香港北角英皇道500號 港運城商場地庫B05號舖3號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-12</EXPDATE>
@@ -47301,7 +47355,7 @@
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
       <LICNO>2911809088</LICNO>
-      <SS>TASTE</SS>
+      <SS>PARKnSHOP</SS>
       <ADR>香港北角英皇道500號 港運城商場地庫B05號舖2號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-12</EXPDATE>
@@ -47448,7 +47502,7 @@
       <SS>七.十一便利店</SS>
       <ADR>香港柴灣興民邨 興民商場4樓403舖B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-14</EXPDATE>
+      <EXPDATE>2028-01-14</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -48610,15 +48664,6 @@
       <ADR>香港柴灣新業街7號 協興工業大廈7樓C室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-24</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>11</DIST>
-      <LICNO>2911811793</LICNO>
-      <SS>MIHK FROZEN FOOD LIMITED</SS>
-      <ADR>香港柴灣安業街3號 新藝工業大廈7樓C單位(A部份)</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -50364,7 +50409,7 @@
       <SS>無印良品 (香港) 有限公司</SS>
       <ADR>香港太古城太古城道18號 太古城中心2樓245號舖C部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-16</EXPDATE>
+      <EXPDATE>2028-01-16</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -50876,6 +50921,15 @@
       <LICNO>2911815218</LICNO>
       <SS>阿環特色小食(閩南風味)</SS>
       <ADR>香港北角春秧街128號 港逸軒地下A鋪</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-02</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>11</DIST>
+      <LICNO>2911815227</LICNO>
+      <SS>阿啡</SS>
+      <ADR>香港鰂魚涌糖廠街9-15號及海光街13-31號 海光苑地下23B號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-02</EXPDATE>
     </LP>
@@ -52236,7 +52290,7 @@
       <SS>7-ELEVEN</SS>
       <ADR>新界沙田馬鞍山 恆安邨商場 2樓235號(B部份)鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-29</EXPDATE>
+      <EXPDATE>2028-01-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -52731,7 +52785,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界沙田馬鞍山耀安邨耀安商場地下G110號鋪B部份</ADR>
       <INFO>#H</INFO>
-      <EXPDATE>2027-01-17</EXPDATE>
+      <EXPDATE>2028-01-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -52749,7 +52803,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界沙田小瀝源路69號帝堡城第一層101鋪B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -53577,7 +53631,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界沙田 大圍美田路30號美林邨美林商場地下G2號鋪位B部份</ADR>
       <INFO>#H</INFO>
-      <EXPDATE>2027-01-05</EXPDATE>
+      <EXPDATE>2028-01-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -53820,7 +53874,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界沙田   馬鞍山烏溪沙路8號迎海薈2樓8號鋪B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-13</EXPDATE>
+      <EXPDATE>2028-01-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -56304,7 +56358,7 @@
       <SS>秋田包餅店</SS>
       <ADR>新界沙田盛田街1號秦石邨秦石商場街市地下 S-CS 20號檔位</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-20</EXPDATE>
+      <EXPDATE>2028-01-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -56921,15 +56975,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>97</DIST>
-      <LICNO>2997812312</LICNO>
-      <SS>肥媽兩餸飯</SS>
-      <ADR>新界沙田馬鞍山西沙路599號銀湖天峰日日．食良 地下M12A &amp; M12B號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>97</DIST>
       <LICNO>2997812321</LICNO>
       <SS>MINT</SS>
       <ADR>新界沙田火炭坳背灣街37-39號峯達工業大廈3樓313室</ADR>
@@ -57542,6 +57587,15 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>97</DIST>
+      <LICNO>2997813403</LICNO>
+      <SS>曉晨日本食品有限公司</SS>
+      <ADR>新界沙田火炭山尾街43-47號環球工業中心10樓6室</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-29</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>97</DIST>
       <LICNO>2997813412</LICNO>
       <SS>華御結</SS>
       <ADR>新界沙田車公廟路18號圍方4樓416A舖</ADR>
@@ -57618,7 +57672,7 @@
       <SS>TEA WG</SS>
       <ADR>新界沙田新城市廣場一期3樓329號舖A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-18</EXPDATE>
+      <EXPDATE>2027-12-18</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -57663,7 +57717,7 @@
       <SS>雞吧</SS>
       <ADR>新界沙田坳背灣街2-12號威力工業中心8樓N室N5部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-24</EXPDATE>
+      <EXPDATE>2028-01-24</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -57672,7 +57726,7 @@
       <SS>OWNCAKE</SS>
       <ADR>新界沙田坳背灣街2-12號威力工業中心8樓N室N3部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-24</EXPDATE>
+      <EXPDATE>2028-01-24</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -58158,7 +58212,7 @@
       <SS>喜茶</SS>
       <ADR>新界沙田沙田車站圍1號連城廣場零售層24號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-17</EXPDATE>
+      <EXPDATE>2027-12-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -59674,6 +59728,15 @@
     </LP>
     <LP>
       <TYPE>FF</TYPE>
+      <DIST>97</DIST>
+      <LICNO>4997816419</LICNO>
+      <SS>焗部地區</SS>
+      <ADR>新界沙田馬鞍山恆錦街1號恆安邨恆安街市地下49號檔</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-02</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
       <DIST>61</DIST>
       <LICNO>2931800014</LICNO>
       <SS>菠蘿仔食堂</SS>
@@ -60192,7 +60255,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍北海街13-15號中栢大廈地下</ADR>
       <INFO>#H</INFO>
-      <EXPDATE>2027-01-29</EXPDATE>
+      <EXPDATE>2028-01-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -62127,7 +62190,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍尖沙咀彌敦道63號 ISQUARE 港鐵樓  MTR 13號鋪鋪位B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-26</EXPDATE>
+      <EXPDATE>2028-01-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -62658,7 +62721,7 @@
       <SS>(沒有中文記錄)</SS>
       <ADR>九龍紅磡紅磡港鐵車站 G樓HUH C9舖</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-25</EXPDATE>
+      <EXPDATE>2028-01-25</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -63190,6 +63253,15 @@
       <ADR>九龍尖沙咀金馬倫道58-60號國鈀大廈地下C舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-23</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>61</DIST>
+      <LICNO>2961814593</LICNO>
+      <SS>尋福記</SS>
+      <ADR>九龍紅磡都會道6號置富都會8樓FS08鋪</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -64116,7 +64188,7 @@
       <SS>7-Eleven</SS>
       <ADR>九龍石硤尾邨 42 座美山樓 1 號舖 B 部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-17</EXPDATE>
+      <EXPDATE>2028-01-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -64206,7 +64278,7 @@
       <SS>7-Eleven</SS>
       <ADR>九龍荔枝角道 392 - 394 號地下 ( B部份 )</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-23</EXPDATE>
+      <EXPDATE>2028-01-23</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -64512,7 +64584,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍深水埗南昌街195-199號, 大埔道47-49號, 元州街2A-2B號, 鑽石樓, 地下E1號舖B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -67541,15 +67613,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>63</DIST>
-      <LICNO>2963809254</LICNO>
-      <SS>甜西施研究所</SS>
-      <ADR>九龍福華街176號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>63</DIST>
       <LICNO>2963809263</LICNO>
       <SS>合樸良作社</SS>
       <ADR>九龍荔枝角永康街29-33號兆威工業大廈7樓701室</ADR>
@@ -68365,15 +68428,6 @@
       <ADR>九龍深水埗長沙灣道95號地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-03</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>63</DIST>
-      <LICNO>2963810531</LICNO>
-      <SS>地庫工房</SS>
-      <ADR>九龍青山道489-491號香港工業中心C座地庫 C2倉庫A、B、C、D、E 及 F部分</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -69548,6 +69602,51 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>63</DIST>
+      <LICNO>2963811880</LICNO>
+      <SS>烏冬福福</SS>
+      <ADR>九龍深水埗長沙灣永明街1號恒昌工廠大廈14樓C室C25部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-19</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>63</DIST>
+      <LICNO>2963811899</LICNO>
+      <SS>CatchA</SS>
+      <ADR>九龍深水埗長沙灣永明街1號恒昌工廠大廈14樓C室C20部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-22</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>63</DIST>
+      <LICNO>2963811905</LICNO>
+      <SS>(沒有記錄)</SS>
+      <ADR>九龍深水埗長沙灣永明街1號恒昌工廠大廈14樓C室C23部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-22</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>63</DIST>
+      <LICNO>2963811914</LICNO>
+      <SS>港呢到</SS>
+      <ADR>九龍深水埗長沙灣永明街1號恒昌工廠大廈14樓C室C22部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-24</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>63</DIST>
+      <LICNO>2963811932</LICNO>
+      <SS>PLATFORM</SS>
+      <ADR>九龍深水埗長沙灣永明街1號恒昌工廠大廈14樓C室C21部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-29</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>63</DIST>
       <LICNO>4963813200</LICNO>
       <SS>Rodsiam</SS>
       <ADR>九龍深水埗營盤街132號元安大廈地下</ADR>
@@ -70443,7 +70542,7 @@
       <SS>V-8 美食軒</SS>
       <ADR>香港灣仔柯布連道4B地下</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-19</EXPDATE>
+      <EXPDATE>2027-12-19</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -70614,7 +70713,7 @@
       <SS>七.十一便利店</SS>
       <ADR>香港灣仔港灣道30號新鴻基中心1樓134至135號舖B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-10</EXPDATE>
+      <EXPDATE>2028-01-10</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -70623,7 +70722,7 @@
       <SS>七.十一便利店</SS>
       <ADR>香港灣仔軒尼詩道245-251號守時商業大廈地下A2舖B部份</ADR>
       <INFO>#H</INFO>
-      <EXPDATE>2027-01-24</EXPDATE>
+      <EXPDATE>2028-01-24</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -71636,6 +71735,15 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>12</DIST>
+      <LICNO>2912805852</LICNO>
+      <SS>優點燉品</SS>
+      <ADR>香港銅鑼灣渣甸坊58號 地下AB舖</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-04</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>12</DIST>
       <LICNO>2912805870</LICNO>
       <SS>The Opera Coffee</SS>
       <ADR>香港炮台山蜆殼街6-16號 寶榮大廈地下G1B鋪</ADR>
@@ -71676,7 +71784,7 @@
       <SS>迷客夏</SS>
       <ADR>香港銅鑼灣利園山道17號 快樂大廈地下</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-14</EXPDATE>
+      <EXPDATE>2028-01-14</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -72446,15 +72554,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>12</DIST>
-      <LICNO>2912808356</LICNO>
-      <SS>新國華肉食公司</SS>
-      <ADR>香港灣仔堅拿道西15號 永德大廈地下G-13號鋪A部份</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>12</DIST>
       <LICNO>2912808383</LICNO>
       <SS>DOUGH BROS</SS>
       <ADR>香港大坑銅鑼灣道90號 明新大廈地下G號鋪</ADR>
@@ -73125,7 +73224,7 @@
       <SS>Shiro bakery</SS>
       <ADR>香港灣仔港灣道2號 香港藝術中心4樓408鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-08</EXPDATE>
+      <EXPDATE>2027-12-08</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -74533,6 +74632,15 @@
     </LP>
     <LP>
       <TYPE>FF</TYPE>
+      <DIST>12</DIST>
+      <LICNO>4912812144</LICNO>
+      <SS>(沒有記錄)</SS>
+      <ADR>香港灣仔交加街26號 地下5號舖</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-03</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
       <DIST>92</DIST>
       <LICNO>2992000017</LICNO>
       <SS>池記粉麵廠</SS>
@@ -74628,7 +74736,7 @@
       <SS>7-Eleven</SS>
       <ADR>新界荃灣石圍角邨商場中心330號舖B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-19</EXPDATE>
+      <EXPDATE>2028-01-19</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -75096,7 +75204,7 @@
       <SS>7-ELEVEN</SS>
       <ADR>新界荃灣楊屋道138號樂悠居地下6C舖部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
+      <EXPDATE>2028-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -75159,7 +75267,7 @@
       <SS>上民凍肉食品有限公司</SS>
       <ADR>新界葵涌國瑞路88號新豐中心A座2樓207室</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
+      <EXPDATE>2027-12-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -75699,7 +75807,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界荃灣馬灣珀麗灣珀麗灣碼頭第一層S5及S6號舖B部份</ADR>
       <INFO>#H</INFO>
-      <EXPDATE>2027-01-17</EXPDATE>
+      <EXPDATE>2028-01-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -77166,7 +77274,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界荃灣白田壩街45號THE MILLS地下G15鋪B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -80037,7 +80145,7 @@
       <SS>星輝食品有限公司</SS>
       <ADR>新界葵涌國瑞路116-122號城市工業中心 11樓A室部份及B室</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-02-11</EXPDATE>
+      <EXPDATE>2028-02-11</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -80402,6 +80510,15 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
+      <LICNO>2992811855</LICNO>
+      <SS>又一間小店木村麵包屋</SS>
+      <ADR>新界荃灣石圍角路3號石圍角商場2樓 326及 327B鋪</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-04</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>92</DIST>
       <LICNO>2992811864</LICNO>
       <SS>小廚美食</SS>
       <ADR>新界荃灣西樓角道186-200號昌安商場1樓41及66號鋪</ADR>
@@ -80460,7 +80577,7 @@
       <SS>星輝食品有限公司</SS>
       <ADR>新界葵青葵涌國瑞路116-122號城市工業中心8樓C室</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-15</EXPDATE>
+      <EXPDATE>2027-12-15</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -80550,7 +80667,7 @@
       <SS>鷄吧</SS>
       <ADR>新界荃灣沙咀道57號荃運工業中心第二期14樓 L室 L5部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-27</EXPDATE>
+      <EXPDATE>2028-01-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -81194,11 +81311,29 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
+      <LICNO>2992812788</LICNO>
+      <SS>少爺雞飯有限公司</SS>
+      <ADR>新界荃灣青山公路611-619號東南工業大廈18樓A室</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-26</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>92</DIST>
       <LICNO>2992812797</LICNO>
       <SS>小島食品有限公司</SS>
       <ADR>新界荃灣橫龍街14-22號德士古道工業中心B座2樓B5室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-26</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>92</DIST>
+      <LICNO>2992812812</LICNO>
+      <SS>章魚無雙</SS>
+      <ADR>新界荃灣青山公路210號富華中心1樓1A(A)號舖</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-11-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -81253,15 +81388,6 @@
       <ADR>新界荃灣 大河道22-28號  榮安大廈 地下 H2B號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-01-01</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
-      <LICNO>4992813646</LICNO>
-      <SS>少爺雞飯有限公司</SS>
-      <ADR>新界荃灣青山公路611-619號東南工業大廈18樓A室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -81657,7 +81783,7 @@
       <SS>Appolo (Magic House) Superstore Ltd.</SS>
       <ADR>新界葵涌大窩口邨 商場2期2號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-04</EXPDATE>
+      <EXPDATE>2028-01-04</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -81954,7 +82080,7 @@
       <SS>7-Eleven</SS>
       <ADR>新界葵涌葵芳邨 葵健樓1-2(B部份)及12-13號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-29</EXPDATE>
+      <EXPDATE>2028-01-29</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -85320,7 +85446,7 @@
       <SS>王滷太</SS>
       <ADR>新界葵涌大窩口邨商業/停車場大樓 (又名大窩口商業中心1座)街市 1樓35號檔(後部份)</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-17</EXPDATE>
+      <EXPDATE>2027-12-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -87138,7 +87264,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界葵涌葵喜街1-11號達利國際中心地下2A號鋪鋪位B部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-30</EXPDATE>
+      <EXPDATE>2028-01-30</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -91138,6 +91264,24 @@
     </LP>
     <LP>
       <TYPE>FF</TYPE>
+      <DIST>91</DIST>
+      <LICNO>4991817146</LICNO>
+      <SS>潤物便利店</SS>
+      <ADR>新界葵涌青山公路-葵涌段445號博譽UG層便利店A部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-03</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
+      <DIST>91</DIST>
+      <LICNO>4991817155</LICNO>
+      <SS>想甜嚐甜</SS>
+      <ADR>新界葵青葵涌青山公路307-311號萬勝工業大廈 14樓2室A部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-03</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FF</TYPE>
       <DIST>98</DIST>
       <LICNO>2998000073</LICNO>
       <SS>真味店</SS>
@@ -91422,7 +91566,7 @@
       <SS>7-ELEVEN</SS>
       <ADR>新界西貢將軍澳寶林邨 寶林商場2樓206號鋪B部份</ADR>
       <INFO>#H</INFO>
-      <EXPDATE>2027-01-21</EXPDATE>
+      <EXPDATE>2028-01-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -93213,7 +93357,7 @@
       <SS>迷客夏</SS>
       <ADR>新界西貢將軍澳坑口培成路15號連理街1樓103-104號舖</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-05</EXPDATE>
+      <EXPDATE>2028-01-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -94617,7 +94761,7 @@
       <SS>三旺</SS>
       <ADR>九龍油塘 四山街四號華輝工業大廈地下B室</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-02-12</EXPDATE>
+      <EXPDATE>2028-02-12</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -96161,15 +96305,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>51</DIST>
-      <LICNO>2951805103</LICNO>
-      <SS>Baker &amp; Patissier Limited</SS>
-      <ADR>九龍九龍灣臨樂街8號商業廣場3樓 315室(主要部份)及316室-318室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
       <LICNO>2951805112</LICNO>
       <SS>爭鮮安食中央工場</SS>
       <ADR>九龍觀塘偉業街221號美德工業大廈8樓B室</ADR>
@@ -96462,7 +96597,7 @@
       <SS>惠豐素食涼茶批發</SS>
       <ADR>九龍九龍灣宏冠道6號鴻力工業中心B座地下B2C室</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-15</EXPDATE>
+      <EXPDATE>2027-12-15</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -98676,7 +98811,7 @@
       <SS>(沒有記錄)</SS>
       <ADR>九龍觀塘榮業街6號海濱工業大廈12樓B單位部分</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
+      <EXPDATE>2027-12-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -99366,7 +99501,7 @@
       <TYPE>FF</TYPE>
       <DIST>51</DIST>
       <LICNO>2951812503</LICNO>
-      <SS>築地銀</SS>
+      <SS>KARAYAMA</SS>
       <ADR>九龍九龍灣德福廣場二期第五層501B號舖8號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2026-12-23</EXPDATE>
@@ -99429,7 +99564,7 @@
       <TYPE>FF</TYPE>
       <DIST>51</DIST>
       <LICNO>2951812585</LICNO>
-      <SS>山城小麵</SS>
+      <SS>自私雞飯</SS>
       <ADR>九龍九龍灣德福廣場二期第五層501B號舖10號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2026-12-29</EXPDATE>
@@ -100467,7 +100602,7 @@
       <SS>Ju&apos;s bakery</SS>
       <ADR>九龍九龍灣啓興道2號太平洋貿易中心3樓31號室</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-16</EXPDATE>
+      <EXPDATE>2028-01-16</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -100485,7 +100620,7 @@
       <SS>Ryax catering limited</SS>
       <ADR>九龍九龍灣啓興道2號太平洋貿易中心3樓32號室</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-16</EXPDATE>
+      <EXPDATE>2028-01-16</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -101448,7 +101583,7 @@
       <SS>懷舊牛雜</SS>
       <ADR>九龍觀塘開源道60號駱駝漆大廈3座地下1A2單位</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
+      <EXPDATE>2027-12-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -102457,15 +102592,6 @@
       <ADR>九龍觀塘開源道60號駱駝漆大廈3座6樓U01室(A部份)</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-03</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951817526</LICNO>
-      <SS>日昇小食</SS>
-      <ADR>九龍觀塘巧明街99號巧明工廠大廈地下1室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -110034,7 +110160,7 @@
       <SS>手作功夫茶</SS>
       <ADR>九龍黃大仙慈雲山中心1樓104A號鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-18</EXPDATE>
+      <EXPDATE>2027-12-18</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -110043,7 +110169,7 @@
       <SS>Air Coffee</SS>
       <ADR>九龍新蒲崗大有街29號宏基中心地下3A號舖</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-23</EXPDATE>
+      <EXPDATE>2027-12-23</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -113090,6 +113216,15 @@
     <LP>
       <TYPE>FG</TYPE>
       <DIST>94</DIST>
+      <LICNO>3294800592</LICNO>
+      <SS>DROOL FROYO (YUEN LONG)</SS>
+      <ADR>新界元朗鳳攸北街5-7號順豐大廈地下 1號鋪(次部份)</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-12-01</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FG</TYPE>
+      <DIST>94</DIST>
       <LICNO>3294800617</LICNO>
       <SS>七.十一便利店</SS>
       <ADR>新界元朗天水圍天湖路天耀邨天耀廣場地下L032號舖D部份舖位</ADR>
@@ -113949,7 +114084,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍旺角旺角道21號地下舖位A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -114138,7 +114273,7 @@
       <SS>7-Eleven</SS>
       <ADR>香港小西灣 富景花園地下9,14,14A, 21 &amp; 22號A鋪</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-27</EXPDATE>
+      <EXPDATE>2028-01-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -114516,7 +114651,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界沙田 大圍美田路30號美林邨美林商場地下G2號鋪位A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-05</EXPDATE>
+      <EXPDATE>2028-01-05</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -114534,7 +114669,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界沙田   馬鞍山烏溪沙路8號迎海薈2樓8號鋪A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-13</EXPDATE>
+      <EXPDATE>2028-01-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -114804,7 +114939,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍佐敦柯士甸道45-53號聯業大廈地下A舖A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -115245,7 +115380,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍深水埗南昌街195-199號, 大埔道47-49號, 元州街2A-2B號, 鑽石樓, 地下E1號舖A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -115308,7 +115443,7 @@
       <SS>七.十一便利店</SS>
       <ADR>九龍長沙灣順寧道360號麗寶花園低層地下4B號舖A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-01</EXPDATE>
+      <EXPDATE>2028-01-01</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -115488,7 +115623,7 @@
       <SS>七.十一便利店</SS>
       <ADR>香港灣仔銅鑼灣銅鑼灣道19-23號 建康大廈地下3號舖(A部份)</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-06</EXPDATE>
+      <EXPDATE>2028-01-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -115893,7 +116028,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界荃灣白田壩街45號THE MILLS地下G15鋪A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-28</EXPDATE>
+      <EXPDATE>2028-01-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -116136,7 +116271,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界葵涌葵涌貨櫃碼頭三號碼頭亞洲貨櫃物流 中心集裝箱貨運站B中心 12樓A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-10</EXPDATE>
+      <EXPDATE>2028-01-10</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -116356,6 +116491,15 @@
     </LP>
     <LP>
       <TYPE>FG</TYPE>
+      <DIST>91</DIST>
+      <LICNO>4291800536</LICNO>
+      <SS>想甜嚐甜</SS>
+      <ADR>新界葵青葵涌 青山公路307-311號  萬勝工業大廈 14樓 2室B部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-03</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FG</TYPE>
       <DIST>98</DIST>
       <LICNO>3298000048</LICNO>
       <SS>七.十一便利店</SS>
@@ -116424,7 +116568,7 @@
       <SS>七.十一便利店</SS>
       <ADR>新界西貢將軍澳唐明街1號富康花園地下53,54,57 &amp;  58號鋪A部份</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-27</EXPDATE>
+      <EXPDATE>2028-01-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -116622,7 +116766,7 @@
       <SS>七十一便利店</SS>
       <ADR>九龍觀塘 牛頭角道觀塘花園大廈孔雀樓285號(A部份)</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-22</EXPDATE>
+      <EXPDATE>2028-01-22</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -122786,7 +122930,7 @@
       <LICNO>3696801414</LICNO>
       <SS>冠興涷肉</SS>
       <ADR>新界粉嶺一鳴路 18號華心邨華心商場地下S11 &amp; 12號鋪</ADR>
-      <INFO></INFO>
+      <INFO>#S</INFO>
       <EXPDATE>2027-08-15</EXPDATE>
     </LP>
     <LP>
@@ -128038,6 +128182,15 @@
     </LP>
     <LP>
       <TYPE>FP</TYPE>
+      <DIST>62</DIST>
+      <LICNO>4662802136</LICNO>
+      <SS>家和優質食材</SS>
+      <ADR>九龍旺角煙廠街9號興發商業大廈地下3號鋪A部份</ADR>
+      <INFO></INFO>
+      <EXPDATE>2027-06-02</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FP</TYPE>
       <DIST>11</DIST>
       <LICNO>3611023697</LICNO>
       <SS>新安</SS>
@@ -128796,7 +128949,7 @@
       <TYPE>FP</TYPE>
       <DIST>11</DIST>
       <LICNO>3611802065</LICNO>
-      <SS>TASTE</SS>
+      <SS>PARKnSHOP</SS>
       <ADR>香港北角英皇道500號 港運城商場地庫B05號舖6,7號檔及部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-05</EXPDATE>
@@ -131130,7 +131283,7 @@
       <SS>日記鮮魚</SS>
       <ADR>新界沙田沙角邨沙角商場地下沙角市場S-SK37號鋪</ADR>
       <INFO>#R</INFO>
-      <EXPDATE>2026-12-12</EXPDATE>
+      <EXPDATE>2027-12-12</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
@@ -131166,7 +131319,7 @@
       <SS>冠興凍肉</SS>
       <ADR>新界沙田沙角邨沙角商場地下沙角市場S-SK24-25號鋪</ADR>
       <INFO>#S</INFO>
-      <EXPDATE>2027-01-23</EXPDATE>
+      <EXPDATE>2028-01-23</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
@@ -132272,7 +132425,7 @@
       <LICNO>3697805750</LICNO>
       <SS>佳寶食品超級市場</SS>
       <ADR>新界沙田小瀝源路 68 號廣源邨廣源商場商業 1 座 地下 2 號鋪部份</ADR>
-      <INFO>#S</INFO>
+      <INFO>#R#S</INFO>
       <EXPDATE>2027-02-10</EXPDATE>
     </LP>
     <LP>
@@ -135932,15 +136085,6 @@
     <LP>
       <TYPE>FP</TYPE>
       <DIST>12</DIST>
-      <LICNO>3612801458</LICNO>
-      <SS>新國華肉食公司</SS>
-      <ADR>香港灣仔堅拿道西15號 永德大廈地下G-13號鋪B部份</ADR>
-      <INFO>#G#H#R</INFO>
-      <EXPDATE>2026-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>12</DIST>
       <LICNO>3612801494</LICNO>
       <SS>MERCATO GOURMET</SS>
       <ADR>香港灣仔永豐街3-11號地下 C號舖1號櫃檯及部份</ADR>
@@ -137278,6 +137422,15 @@
       <ADR>新界荃灣川龍街88號協和廣場地下4號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-10-19</EXPDATE>
+    </LP>
+    <LP>
+      <TYPE>FP</TYPE>
+      <DIST>92</DIST>
+      <LICNO>3692802880</LICNO>
+      <SS>鮮尚鮮食材專門店</SS>
+      <ADR>新界荃灣楊屋道55/57號及川龍街133-135號 地下F及G舖部分</ADR>
+      <INFO>#R</INFO>
+      <EXPDATE>2027-12-01</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
@@ -141408,7 +141561,7 @@
       <SS>良記肉枱</SS>
       <ADR>九龍秀茂坪秀茂坪商場秀茂坪街市地下102號檔</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-01-26</EXPDATE>
+      <EXPDATE>2028-01-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
@@ -147780,7 +147933,7 @@
       <SS>王滷太</SS>
       <ADR>新界葵涌大窩口邨商業/停車場大樓 (又名大窩口商業中心1座)街市 1樓35號檔(前部份)</ADR>
       <INFO></INFO>
-      <EXPDATE>2026-12-17</EXPDATE>
+      <EXPDATE>2027-12-17</EXPDATE>
     </LP>
     <LP>
       <TYPE>FS</TYPE>
