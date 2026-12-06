@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-05</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-06</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -406,15 +406,6 @@
       <ADR>九龍紅磡黃埔花園2期地下6A舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-05-10</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FB</TYPE>
-      <DIST>52</DIST>
-      <LICNO>2152800347</LICNO>
-      <SS>J&apos;AIME PAIN</SS>
-      <ADR>九龍旺角亞皆老街100號皆寧大廈地下B鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FB</TYPE>
@@ -27608,15 +27599,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>15</DIST>
-      <LICNO>2915801231</LICNO>
-      <SS>美食獵人</SS>
-      <ADR>香港香港仔香港仔大道223-227號 利群商業大廈地下32C號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>15</DIST>
       <LICNO>2915801259</LICNO>
       <SS>營滙食品有限公司</SS>
       <ADR>香港鴨脷洲利興街10號港灣工貿中心4樓9室</ADR>
@@ -46562,15 +46544,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
-      <LICNO>2911806991</LICNO>
-      <SS>SMOKO</SS>
-      <ADR>香港炮台山宏安道2-12號 宏輝大廈地下8號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>11</DIST>
       <LICNO>2911807028</LICNO>
       <SS>LADY M</SS>
       <ADR>香港東區柴灣新業街6號 安力工業中心16樓1604室</ADR>
@@ -62087,15 +62060,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>61</DIST>
-      <LICNO>2961812481</LICNO>
-      <SS>CHATERAISE</SS>
-      <ADR>九龍尖沙咀彌敦道63號國際廣場地鐵層06A鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>61</DIST>
       <LICNO>2961812490</LICNO>
       <SS>鰹烏冬</SS>
       <ADR>九龍彌敦道380號香港逸東酒店地下低層8號鋪</ADR>
@@ -62434,15 +62398,6 @@
       <ADR>九龍紅磡都會道6號置富都會8樓2號食物檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-17</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>61</DIST>
-      <LICNO>2961813208</LICNO>
-      <SS>The Bakerism</SS>
-      <ADR>九龍尖沙咀金巴利道68號地下C鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -79322,15 +79277,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
-      <LICNO>2992810348</LICNO>
-      <SS>小川</SS>
-      <ADR>新界荃灣楊屋道138號樂悠居1樓8A號鋪</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
       <LICNO>2992810357</LICNO>
       <SS>日子咖啡</SS>
       <ADR>新界荃灣橫龍街43-47號龍力工業大廈 地下1號舖A部份</ADR>
@@ -87976,15 +87922,6 @@
       <ADR>新界葵涌打磚坪街49-53號華基工業大廈1座20樓 K室後部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>91</DIST>
-      <LICNO>2991812745</LICNO>
-      <SS>2 Kims&apos; Factory</SS>
-      <ADR>新界葵涌打磚坪街49-53號華基工業大廈2座15樓C室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -102596,15 +102533,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>51</DIST>
-      <LICNO>2951817544</LICNO>
-      <SS>Gusto Gelato Limited</SS>
-      <ADR>九龍觀塘觀塘道460-470號官塘工業中心二期 四樓L室B部分</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
       <LICNO>2951817553</LICNO>
       <SS>LENZYCAKE</SS>
       <ADR>九龍觀塘駿業街60號駿運工業大廈12樓F室</ADR>
@@ -117028,15 +116956,6 @@
       <ADR>九龍觀塘觀塘道460-470號觀塘工業中心第二期 13樓F1室(小部份)</ADR>
       <INFO></INFO>
       <EXPDATE>2027-05-16</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FG</TYPE>
-      <DIST>51</DIST>
-      <LICNO>3251800924</LICNO>
-      <SS>Gusto Gelato Limited</SS>
-      <ADR>九龍觀塘觀塘道460-470號官塘工業中心二期 四樓L室A部分</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>

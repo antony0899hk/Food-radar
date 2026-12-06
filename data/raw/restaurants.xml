@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-05</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-06</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -4008,15 +4008,6 @@
       <ADR>香港西區皇后大道西503號地下</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218809433</LICNO>
-      <SS>C108</SS>
-      <ADR>香港中環奧卑利街15號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -30625,15 +30616,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>95</DIST>
-      <LICNO>2295802453</LICNO>
-      <SS>廣成麵家</SS>
-      <ADR>新界大埔寶鄉街46-52號美雲樓地下A鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>95</DIST>
       <LICNO>2295802471</LICNO>
       <SS>豪宴皇宮</SS>
       <ADR>新界大埔寶湖道1號富盈門商業區的1樓</ADR>
@@ -35634,15 +35616,6 @@
       <ADR>新界屯門石排頭徑1號卓爾廣場2樓208號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>93</DIST>
-      <LICNO>2293806691</LICNO>
-      <SS>純寿司</SS>
-      <ADR>新界屯門屯隆街1號錦薈坊商場3樓320-326號鋪</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -55483,15 +55456,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>97</DIST>
-      <LICNO>2297809528</LICNO>
-      <SS>雞同鴨講</SS>
-      <ADR>新界沙田小瀝源路68號廣源邨廣源商場2座(商業部份)1樓8及 9鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>97</DIST>
       <LICNO>2297809537</LICNO>
       <SS>鳥十</SS>
       <ADR>新界沙田大圍車公廟路18號圍方二樓233號鋪</ADR>
@@ -63727,15 +63691,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>61</DIST>
-      <LICNO>2261816361</LICNO>
-      <SS>O DELICE!</SS>
-      <ADR>九龍尖沙咀彌敦道100號THE ONE 4樓L407鋪</ADR>
-      <INFO>#E#F</INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>61</DIST>
       <LICNO>2261816370</LICNO>
       <SS>研香</SS>
       <ADR>九龍尖沙咀厚福街7號地下</ADR>
@@ -67179,15 +67134,6 @@
       <ADR>九龍柯士甸道西1號圓方1樓1002舖及1002舖前座位間</ADR>
       <INFO>#E#F#G#H</INFO>
       <EXPDATE>2027-12-04</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>61</DIST>
-      <LICNO>2261822634</LICNO>
-      <SS>Awesome Bar &amp; Cafe</SS>
-      <ADR>九龍尖沙咀科學館道14號 新文華中心商場平台部份1樓舖及地下1D號 及舖前露天座位</ADR>
-      <INFO>#A#F</INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -83275,15 +83221,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>12</DIST>
-      <LICNO>2212819414</LICNO>
-      <SS>米走雞</SS>
-      <ADR>香港銅鑼灣渣甸街50號渣甸中心25樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>12</DIST>
       <LICNO>2212819423</LICNO>
       <SS>噹噹餸</SS>
       <ADR>香港灣仔軒尼詩道78號偉倫大樓地下</ADR>
@@ -88509,15 +88446,6 @@
       <ADR>新界荃灣楊屋道1號荃新天地高層地下37號舖</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-12-03</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>92</DIST>
-      <LICNO>2292802203</LICNO>
-      <SS>La Rosabelle Bar &amp; Grill</SS>
-      <ADR>新界荃灣馬灣珀麗路8號 珀麗灣沙灘商場第一層6號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -124450,15 +124378,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>96</DIST>
-      <LICNO>3196800832</LICNO>
-      <SS>潮記粉面</SS>
-      <ADR>新界粉嶺皇后山邨皇后山商場第一層平台104號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>96</DIST>
       <LICNO>3196800841</LICNO>
       <SS>仁和堂龜苓膏專門店</SS>
       <ADR>新界粉嶺皇后山邨皇后山商場地下30號鋪</ADR>
@@ -132685,15 +132604,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>11</DIST>
-      <LICNO>3111803586</LICNO>
-      <SS>好好便當</SS>
-      <ADR>香港北角英皇道937號麗池花園D1座地下C舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>11</DIST>
       <LICNO>3111803595</LICNO>
       <SS>蠔之神定食屋</SS>
       <ADR>香港筲箕灣筲箕灣東大街4至10號東寶大廈地下3A鋪</ADR>
@@ -137275,15 +137185,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>61</DIST>
-      <LICNO>3161806933</LICNO>
-      <SS>天十</SS>
-      <ADR>九龍尖沙咀天文臺圍10至12號地下高層2號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>61</DIST>
       <LICNO>3161806942</LICNO>
       <SS>一森素食</SS>
       <ADR>九龍油麻地砵蘭街44號 窩打老道9-11號 榮德大廈西翼B座地下11B鋪</ADR>
@@ -138432,15 +138333,6 @@
       <ADR>九龍尖沙咀漆咸道南107-109號 中晶金融中心7樓</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-18</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>61</DIST>
-      <LICNO>3161809543</LICNO>
-      <SS>The Salfee Bar</SS>
-      <ADR>九龍尖沙咀中間道15號 H ZENTRE地下5號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
