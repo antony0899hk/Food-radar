@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-12</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-13</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -1569,15 +1569,6 @@
       <ADR>香港中環昭隆街17號地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218800807</LICNO>
-      <SS>Four Seasons Hotel</SS>
-      <ADR>香港中環金融街8號香港四季酒店1層地庫A部份, 2層裙樓大堂宴會廳及會議廳及4層裙樓小宴會廳</ADR>
-      <INFO>#F</INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -30369,15 +30360,6 @@
       <ADR>新界大埔汀角路1211E地段翠和里1號 永發樓地下1A鋪</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-12-01</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>95</DIST>
-      <LICNO>2295801830</LICNO>
-      <SS>章記海鮮燒鵝小館</SS>
-      <ADR>新界大埔翠怡街3號翠怡花園第一層4,5及6號鋪(部份)</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -63201,15 +63183,6 @@
       <ADR>九龍佐敦德成街4-16號富裕臺A座地下2號舖</ADR>
       <INFO>#F#G#H</INFO>
       <EXPDATE>2027-12-12</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>61</DIST>
-      <LICNO>2261815076</LICNO>
-      <SS>傷心酸辣粉(尖沙咀1)</SS>
-      <ADR>九龍尖沙咀科學館道14號新文華中心 一樓商場平台228-236號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -114330,15 +114303,6 @@
       <ADR>香港中環士丹頓街３６號地下及閣樓D鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-02</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>18</DIST>
-      <LICNO>3118802704</LICNO>
-      <SS>ONE PIECE</SS>
-      <ADR>香港中環蘭桂芳15-16號協興大廈4樓B號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>

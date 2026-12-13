@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-12</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-13</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -8956,15 +8956,6 @@
       <ADR>香港德輔道西333及335號 地下A部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-13</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2918800381</LICNO>
-      <SS>香港四季酒店</SS>
-      <ADR>香港中環金融街8號 香港四季酒店1層地庫B部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -21628,15 +21619,6 @@
       <ADR>新界元朗天水圍天華路30號天頌苑T TOWN SOUTH 地下SG22號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-10-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>94</DIST>
-      <LICNO>2994807582</LICNO>
-      <SS>梁記魚蛋</SS>
-      <ADR>新界元朗元朗新街1-49號合益廣場地下及閣樓A1號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-11-07</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -37324,15 +37306,6 @@
       <ADR>新界屯門田景路31號良景廣場2樓L239號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-05</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>93</DIST>
-      <LICNO>2993808685</LICNO>
-      <SS>大豐收</SS>
-      <ADR>新界屯門良景邨市集地下44號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -61273,15 +61246,6 @@
       <ADR>九龍油麻地彌敦道380號香港逸東酒店地下低層4號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-02</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>61</DIST>
-      <LICNO>2961810148</LICNO>
-      <SS>SONNYS AMERICAN</SS>
-      <ADR>九龍彌敦道380號逸東酒店地下低層6號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -96049,15 +96013,6 @@
       <ADR>九龍牛頭角定業街11號仁寧大廈地下B鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951802706</LICNO>
-      <SS>沒有記錄</SS>
-      <ADR>九龍觀塘19-21成業街成業工業大廈4樓20室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-13</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
