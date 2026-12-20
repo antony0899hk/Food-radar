@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-19</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-20</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -2118,15 +2118,6 @@
       <ADR>香港中環安和里14號歌賦街29-31號地牢</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-12-16</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218803514</LICNO>
-      <SS>GoodLuck LKF</SS>
-      <ADR>香港中環榮華里8-16號榮華大廈B座地下16號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -7945,15 +7936,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>18</DIST>
-      <LICNO>2218817395</LICNO>
-      <SS>KITCHEN LAB</SS>
-      <ADR>香港中環士丹頓街22號 昇寓1樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
       <LICNO>2218817429</LICNO>
       <SS>誠記小籠包拉麵</SS>
       <ADR>香港巴丙頓道4號 海明苑低層地下2號鋪</ADR>
@@ -11667,15 +11649,6 @@
       <ADR>九龍紅磡崇潔街28號地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-23</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>52</DIST>
-      <LICNO>2252244687</LICNO>
-      <SS>南北小聚</SS>
-      <ADR>九龍紅磡湖光街1號聯成大廈1及2號地舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -47608,15 +47581,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>11</DIST>
-      <LICNO>2211806976</LICNO>
-      <SS>A Poele</SS>
-      <ADR>香港太古城太裕路5號興安閣G514鋪地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>11</DIST>
       <LICNO>2211806985</LICNO>
       <SS>General Restaurant</SS>
       <ADR>香港鰂魚涌康山道2號康怡廣場(南)地下16-01號鋪</ADR>
@@ -49395,15 +49359,6 @@
       <ADR>香港北角渣華道123號 北角匯第2期地下G38號舖</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-12-14</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>11</DIST>
-      <LICNO>2211810289</LICNO>
-      <SS>UMI</SS>
-      <ADR>香港西灣河鯉景灣 太康街45號B段 地下GB02B-07號舖</ADR>
-      <INFO>#F#G#H</INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -62386,15 +62341,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>61</DIST>
-      <LICNO>2261812828</LICNO>
-      <SS>Pizza Max Bistro</SS>
-      <ADR>九龍尖沙咀上海街22號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>61</DIST>
       <LICNO>2261812882</LICNO>
       <SS>沒有記錄</SS>
       <ADR>九龍佐敦吳松街113號地下</ADR>
@@ -74604,15 +74550,6 @@
       <ADR>九龍長沙灣長沙灣道833號 長沙灣廣場1樓101B號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>63</DIST>
-      <LICNO>2263808643</LICNO>
-      <SS>八月茶室</SS>
-      <ADR>九龍長沙灣元州街350號家壹地下1-3舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -110833,15 +110770,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>53</DIST>
-      <LICNO>2253244693</LICNO>
-      <SS>肥仔銘餐廳</SS>
-      <ADR>九龍新蒲崗錦榮街9號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>53</DIST>
       <LICNO>2253252494</LICNO>
       <SS>三記美食</SS>
       <ADR>九龍黃大仙慈雲山蒲景里4號地下</ADR>
@@ -115676,7 +115604,7 @@
       <TYPE>RR</TYPE>
       <DIST>18</DIST>
       <LICNO>3118807435</LICNO>
-      <SS>順逆咖啡酒館</SS>
+      <SS>Martin Laksa Bar</SS>
       <ADR>香港上環荷李活道192號地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-02-05</EXPDATE>
@@ -116859,15 +116787,6 @@
       <ADR>香港中環荷李活道31-33號7樓</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-09</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>18</DIST>
-      <LICNO>3118809848</LICNO>
-      <SS>MIXO</SS>
-      <ADR>香港上環太平山街26號地下A鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
@@ -151819,15 +151738,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>51</DIST>
-      <LICNO>3151801014</LICNO>
-      <SS>八方雲集鍋貼水餃專門店</SS>
-      <ADR>九龍觀塘牛頭角道357-375號, 康寧道23號及 通明街8號仁安大廈地下K鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>51</DIST>
       <LICNO>3151801050</LICNO>
       <SS>Santo Coffee</SS>
       <ADR>九龍官塘偉業街223-231號宏利金融中心1樓2號舖</ADR>
@@ -155766,15 +155676,6 @@
       <ADR>九龍聯合道198號樂富邨 商業中心一座(二區)地下106號街市檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>53</DIST>
-      <LICNO>3153801425</LICNO>
-      <SS>Brew Dog</SS>
-      <ADR>九龍新蒲崗大有街3號萬廸廣場1樓L舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>

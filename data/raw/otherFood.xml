@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-19</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-20</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -3304,15 +3304,6 @@
       <ADR>九龍觀塘鯉魚門道2號新城工商中心4樓19室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-05-04</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FB</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2151800447</LICNO>
-      <SS>MR. RICH BAKERY</SS>
-      <ADR>九龍觀塘偉業街116號聯邦工大廈3樓小部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>FB</TYPE>
@@ -49343,15 +49334,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
-      <LICNO>2911812909</LICNO>
-      <SS>「一點回味」廚房</SS>
-      <ADR>香港柴灣新業街6號 安力工業中心24樓2412室</ADR>
-      <INFO>#J</INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>11</DIST>
       <LICNO>2911812945</LICNO>
       <SS>Coffee + Space</SS>
       <ADR>香港北角電氣道233號 城市花園商場9座地下R1鋪</ADR>
@@ -84182,15 +84164,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>91</DIST>
-      <LICNO>2991805284</LICNO>
-      <SS>華豐醬園有限公司</SS>
-      <ADR>新界葵涌永健路2號葵灣工業大廈16樓(部份)</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>91</DIST>
       <LICNO>2991805309</LICNO>
       <SS>富成環球海產有限公司</SS>
       <ADR>新界葵涌大連排道36-40號貴盛工業大廈第一期6字樓A-2室</ADR>
@@ -111056,15 +111029,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>53</DIST>
-      <LICNO>2953805392</LICNO>
-      <SS>臻．茶</SS>
-      <ADR>九龍鑽石山龍蟠街3號荷里活廣場第2層237A號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>53</DIST>
       <LICNO>2953805417</LICNO>
       <SS>慷慨極有限公司</SS>
       <ADR>九龍新蒲崗五芳街27-29號彩虹道222-224號 永濟工業大廈8樓D室主要部份</ADR>
@@ -122104,15 +122068,6 @@
       <ADR>新界元朗元朗安寧路59B號同昌樓地下6號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-10-13</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>94</DIST>
-      <LICNO>3694803920</LICNO>
-      <SS>保證鮮食品公司</SS>
-      <ADR>新界元朗俊賢坊8號兆日樓地下C鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-20</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
