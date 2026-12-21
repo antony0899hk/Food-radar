@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-20</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-21</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -13427,7 +13427,7 @@
       <TYPE>RL</TYPE>
       <DIST>52</DIST>
       <LICNO>2252804836</LICNO>
-      <SS>Yakiniku Kakura</SS>
+      <SS>GYUFATHER</SS>
       <ADR>九龍紅磡黃埔花園第11期(聚寶坊)地下G1及G3 號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-05-10</EXPDATE>
@@ -23655,15 +23655,6 @@
       <ADR>新界元朗   馬田路50號朗景臺第二期地下13-19號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-04</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>94</DIST>
-      <LICNO>2294812077</LICNO>
-      <SS>雲川</SS>
-      <ADR>新界元朗天水圍 天恩路12-18號  +WOO 2期 1樓108號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -45421,15 +45412,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>11</DIST>
-      <LICNO>2211183936</LICNO>
-      <SS>金谷茶餐廳</SS>
-      <ADR>香港北角 英皇道702號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>11</DIST>
       <LICNO>2211185914</LICNO>
       <SS>彩福喜宴</SS>
       <ADR>香港北角 英皇道243-255號 國都廣場2樓及3樓全層</ADR>
@@ -45768,15 +45750,6 @@
       <ADR>香港柴灣小西灣道28號 藍灣廣場G8地舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-10</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>11</DIST>
-      <LICNO>2211800613</LICNO>
-      <SS>三德素食館</SS>
-      <ADR>香港北角英皇道395號1樓東翼</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -51789,15 +51762,6 @@
       <ADR>新界沙田澤祥街18號(香港凱悅酒店-沙田) 第4層(部份)</ADR>
       <INFO>#D</INFO>
       <EXPDATE>2027-09-22</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>97</DIST>
-      <LICNO>2297801454</LICNO>
-      <SS>粵軒</SS>
-      <ADR>新界沙田大圍積福街82號康樂樓地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -61927,15 +61891,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>61</DIST>
-      <LICNO>2261811773</LICNO>
-      <SS>星星 pho cha</SS>
-      <ADR>九龍文英街18號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>61</DIST>
       <LICNO>2261811782</LICNO>
       <SS>恐龍先生</SS>
       <ADR>九龍尖沙咀厚福街8號H8 2樓全層</ADR>
@@ -70284,15 +70239,6 @@
       <ADR>九龍美孚新邨蘭秀道28 號地下43B號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-03</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>63</DIST>
-      <LICNO>2263215182</LICNO>
-      <SS>GABO GOURMET RESTAURANT</SS>
-      <ADR>九龍深水埗醫局街 181 - 183 號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -80611,15 +80557,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>12</DIST>
-      <LICNO>2212813355</LICNO>
-      <SS>ALTO BAR &amp; GRILL</SS>
-      <ADR>香港銅鑼灣登龍街18號 V POINT 31樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>12</DIST>
       <LICNO>2212813364</LICNO>
       <SS>悅悅川菜</SS>
       <ADR>香港天后留仙街３號雅景樓部份地下(Ｂ1及B2)舖</ADR>
@@ -89571,15 +89508,6 @@
       <ADR>新界荃灣荃華街3號悅來酒店悅來坊地庫一樓B102鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-11</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>92</DIST>
-      <LICNO>2292805044</LICNO>
-      <SS>尚點-悅來店/牛の鍋/生記海鮮酒家</SS>
-      <ADR>新界荃灣荃華街3號悅來酒店悅來坊 2樓201、202、203號舖</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -114676,15 +114604,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>18</DIST>
-      <LICNO>3118803938</LICNO>
-      <SS>無敵家</SS>
-      <ADR>香港上環孖沙街9-11號地下及閣樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>18</DIST>
       <LICNO>3118803965</LICNO>
       <SS>Fuel Espresso</SS>
       <ADR>香港中環皇后大道中15號置地廣場地庫第一層B47A鋪及 B47A鋪對面兩個指定坐位間</ADR>
@@ -137284,15 +137203,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>61</DIST>
-      <LICNO>3161806003</LICNO>
-      <SS>Reaction Coffee Roasters</SS>
-      <ADR>九龍尖沙咀麼地道32-48號 &amp; 白蘭軒道1號 麗東大廈地下A舖B部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>61</DIST>
       <LICNO>3161806049</LICNO>
       <SS>牛b仔清湯腩餐廳</SS>
       <ADR>九龍佐敦北海街11號地下</ADR>
@@ -138765,15 +138675,6 @@
       <ADR>九龍尖沙咀廣東道116-120號海威商業中心8樓</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-19</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>61</DIST>
-      <LICNO>3161809589</LICNO>
-      <SS>風林火山有限公司</SS>
-      <ADR>九龍尖沙咀漆咸道南23-27號 海景大廈LUNA MARKET地下R1鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
@@ -143652,15 +143553,6 @@
       <ADR>香港大坑安庶庇街6號地下</ADR>
       <INFO>#G#H</INFO>
       <EXPDATE>2027-12-16</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>12</DIST>
-      <LICNO>3112803510</LICNO>
-      <SS>Yomama Yogurt</SS>
-      <ADR>香港銅鑼灣告士打道311號皇室堡4樓404號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
@@ -154785,15 +154677,6 @@
       <ADR>香港大嶼山香港國際機場北衛星客運廊 第五層5NC154號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-09-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>17</DIST>
-      <LICNO>3117801777</LICNO>
-      <SS>URBAN COFFEE ROASTER</SS>
-      <ADR>香港大嶼山香港國際機場一號客運大樓 離境西翼大堂第6層6W570A舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>

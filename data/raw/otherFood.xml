@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-20</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-21</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -2125,15 +2125,6 @@
       <ADR>九龍基隆街 262 號地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-07-13</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FB</TYPE>
-      <DIST>63</DIST>
-      <LICNO>2163244668</LICNO>
-      <SS>田村</SS>
-      <ADR>九龍大埔道 150 號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>FB</TYPE>
@@ -22402,15 +22393,6 @@
       <ADR>新界元朗豐年路7號及大陂頭徑26-36號豐年樓 地下A2-1號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-13</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>94</DIST>
-      <LICNO>2994809357</LICNO>
-      <SS>麵聖</SS>
-      <ADR>新界元朗教育路68號兆豐樓地下21號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -50999,15 +50981,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>11</DIST>
-      <LICNO>2911815254</LICNO>
-      <SS>百喜烘焙</SS>
-      <ADR>香港西灣河筲箕灣道162號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>11</DIST>
       <LICNO>2911815263</LICNO>
       <SS>JENNY BAKERY</SS>
       <ADR>香港柴灣康民街6號 金萬豐工業大廈1樓</ADR>
@@ -71285,15 +71258,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>12</DIST>
-      <LICNO>2912803759</LICNO>
-      <SS>蛇王燊</SS>
-      <ADR>香港灣仔交加街12號地下J鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>12</DIST>
       <LICNO>2912803795</LICNO>
       <SS>聖安娜餅屋</SS>
       <ADR>香港灣仔跑馬地成和道21號地下</ADR>
@@ -74611,15 +74575,6 @@
       <ADR>香港灣仔星街9號星域軒2座1樓3號舖A部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-06</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>12</DIST>
-      <LICNO>4912811840</LICNO>
-      <SS>貝比嚳咖啡店</SS>
-      <ADR>香港銅鑼灣謝斐道506-508號 聯成商業中心22樓3號鋪部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -97246,15 +97201,6 @@
       <ADR>九龍觀塘駿業里10號業運工業大廈14樓G室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-15</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951806975</LICNO>
-      <SS>榮鈦行</SS>
-      <ADR>九龍油塘高輝道17號 油塘工業城A1座8樓22室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-21</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
