@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:47:32.536Z",
+  "generatedAt": "2026-12-26T07:28:24.409Z",
   "source": "FEHD official XML",
   "restaurants": [
     {
@@ -1609,14 +1609,6 @@
       "addressKey": "香港堅尼地城厚和街38號持平大廈GC及D號鋪",
       "type": "RL",
       "expiry": "2027-11-29"
-    },
-    {
-      "licno": "2218802210",
-      "shopSign": "Cut Lab",
-      "address": "香港中環雲咸街43-55號余悅禮行 地下低層及地下(部分)",
-      "addressKey": "香港中環雲咸街4355號余悅禮行G低層及G部分",
-      "type": "RL",
-      "expiry": "2026-12-26"
     },
     {
       "licno": "2218802371",
@@ -8001,14 +7993,6 @@
       "addressKey": "香港中環雪廠街2430號順豪商業大廈G",
       "type": "RL",
       "expiry": "2027-12-16"
-    },
-    {
-      "licno": "2218819133",
-      "shopSign": "韓魂",
-      "address": "香港堅尼地城卑路乍街84號IMPERIAL KENNEDY SHOPPING ARCADE 1樓11鋪",
-      "addressKey": "香港堅尼地城卑路乍街84號IMPERIALKENNEDYSHOPPINGARCADE1樓11鋪",
-      "type": "RL",
-      "expiry": "2026-12-26"
     },
     {
       "licno": "2218819142",
@@ -43011,14 +42995,6 @@
       "expiry": "2027-12-19"
     },
     {
-      "licno": "2211808671",
-      "shopSign": "地茂冰室小廚",
-      "address": "香港西灣河街142-144號 海順大廈地下B鋪",
-      "addressKey": "香港西灣河街142144號海順大廈GB鋪",
-      "type": "RL",
-      "expiry": "2026-12-26"
-    },
-    {
       "licno": "2211808680",
       "shopSign": "天藍",
       "address": "香港北角北角邨里1號北角匯東座3樓301號舖",
@@ -54561,14 +54537,6 @@
       "addressKey": "九龍尖沙咀東麼地道75號南洋中心G78號舖",
       "type": "RL",
       "expiry": "2027-12-22"
-    },
-    {
-      "licno": "2261810381",
-      "shopSign": "功夫點心",
-      "address": "九龍砵蘭街10,10A,12,14&16號宜發大廈地下 A, B&C舖",
-      "addressKey": "九龍砵蘭街1010A1214&16號宜發大廈GAB&C舖",
-      "type": "RL",
-      "expiry": "2026-12-26"
     },
     {
       "licno": "2261810451",
@@ -66617,14 +66585,6 @@
       "addressKey": "九龍長沙灣長義街9號D2PLACE3樓301鋪",
       "type": "RL",
       "expiry": "2027-11-28"
-    },
-    {
-      "licno": "2263809105",
-      "shopSign": "好品餐廳",
-      "address": "九龍深水埗福華街126號地下B鋪",
-      "addressKey": "九龍深水埗福華街126號GB鋪",
-      "type": "RL",
-      "expiry": "2026-12-26"
     },
     {
       "licno": "2263809114",
@@ -114187,14 +114147,6 @@
       "expiry": "2027-12-12"
     },
     {
-      "licno": "3193802679",
-      "shopSign": "蝴蝶美食",
-      "address": "新界屯門湖翠路1號蝴蝶邨商業綜合大樓(又稱蝴蝶廣場)地下 (又稱L1)街市M403號檔",
-      "addressKey": "新界屯門湖翠路1號蝴蝶邨商業綜合大樓又稱蝴蝶廣場G又稱L1街市M403號檔",
-      "type": "RR",
-      "expiry": "2026-12-26"
-    },
-    {
       "licno": "3193802688",
       "shopSign": "茶一",
       "address": "新界屯門欣寶路8號NOVO WALK地下26號鋪",
@@ -142628,14 +142580,6 @@
       "type": "RL",
       "expiry": "2027-12-19"
     },
-    "2211808671": {
-      "licno": "2211808671",
-      "shopSign": "地茂冰室小廚",
-      "address": "香港西灣河街142-144號 海順大廈地下B鋪",
-      "addressKey": "香港西灣河街142144號海順大廈GB鋪",
-      "type": "RL",
-      "expiry": "2026-12-26"
-    },
     "2211808680": {
       "licno": "2211808680",
       "shopSign": "天藍",
@@ -160468,14 +160412,6 @@
       "type": "RL",
       "expiry": "2027-11-29"
     },
-    "2218802210": {
-      "licno": "2218802210",
-      "shopSign": "Cut Lab",
-      "address": "香港中環雲咸街43-55號余悅禮行 地下低層及地下(部分)",
-      "addressKey": "香港中環雲咸街4355號余悅禮行G低層及G部分",
-      "type": "RL",
-      "expiry": "2026-12-26"
-    },
     "2218802371": {
       "licno": "2218802371",
       "shopSign": "歡樂今燒",
@@ -166859,14 +166795,6 @@
       "addressKey": "香港中環雪廠街2430號順豪商業大廈G",
       "type": "RL",
       "expiry": "2027-12-16"
-    },
-    "2218819133": {
-      "licno": "2218819133",
-      "shopSign": "韓魂",
-      "address": "香港堅尼地城卑路乍街84號IMPERIAL KENNEDY SHOPPING ARCADE 1樓11鋪",
-      "addressKey": "香港堅尼地城卑路乍街84號IMPERIALKENNEDYSHOPPINGARCADE1樓11鋪",
-      "type": "RL",
-      "expiry": "2026-12-26"
     },
     "2218819142": {
       "licno": "2218819142",
@@ -185740,14 +185668,6 @@
       "type": "RL",
       "expiry": "2027-12-22"
     },
-    "2261810381": {
-      "licno": "2261810381",
-      "shopSign": "功夫點心",
-      "address": "九龍砵蘭街10,10A,12,14&16號宜發大廈地下 A, B&C舖",
-      "addressKey": "九龍砵蘭街1010A1214&16號宜發大廈GAB&C舖",
-      "type": "RL",
-      "expiry": "2026-12-26"
-    },
     "2261810451": {
       "licno": "2261810451",
       "shopSign": "NAKAME NO TEPPEN",
@@ -204059,14 +203979,6 @@
       "addressKey": "九龍長沙灣長義街9號D2PLACE3樓301鋪",
       "type": "RL",
       "expiry": "2027-11-28"
-    },
-    "2263809105": {
-      "licno": "2263809105",
-      "shopSign": "好品餐廳",
-      "address": "九龍深水埗福華街126號地下B鋪",
-      "addressKey": "九龍深水埗福華街126號GB鋪",
-      "type": "RL",
-      "expiry": "2026-12-26"
     },
     "2263809114": {
       "licno": "2263809114",
@@ -266196,14 +266108,6 @@
       "type": "RR",
       "expiry": "2027-12-12"
     },
-    "3193802679": {
-      "licno": "3193802679",
-      "shopSign": "蝴蝶美食",
-      "address": "新界屯門湖翠路1號蝴蝶邨商業綜合大樓(又稱蝴蝶廣場)地下 (又稱L1)街市M403號檔",
-      "addressKey": "新界屯門湖翠路1號蝴蝶邨商業綜合大樓又稱蝴蝶廣場G又稱L1街市M403號檔",
-      "type": "RR",
-      "expiry": "2026-12-26"
-    },
     "3193802688": {
       "licno": "3193802688",
       "shopSign": "茶一",
@@ -277750,8 +277654,8 @@
     }
   },
   "stats": {
-    "restaurants": 17359,
-    "restaurantsWithShopSign": 17359,
-    "otherFood": 16594
+    "restaurants": 17353,
+    "restaurantsWithShopSign": 17353,
+    "otherFood": 16589
   }
 }

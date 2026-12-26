@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-25</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-26</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -10441,15 +10441,6 @@
       <ADR>香港中環士丹頓街34B號地下A號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2918806529</LICNO>
-      <SS>FOODBOX</SS>
-      <ADR>香港中環香港站一樓HOK68號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -21474,7 +21465,7 @@
       <SS>味源冰室</SS>
       <ADR>新界元朗洪水橋洪元路1號洪福邨街市地下2號檔</ADR>
       <INFO></INFO>
-      <EXPDATE>2027-03-06</EXPDATE>
+      <EXPDATE>2028-03-06</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -79826,15 +79817,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
-      <LICNO>2992810445</LICNO>
-      <SS>2派克脆皮雞排</SS>
-      <ADR>新界荃灣富華街9號運通洋樓地下N鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
       <LICNO>2992810454</LICNO>
       <SS>茶咖</SS>
       <ADR>新界荃灣荃灣市地段第326號荃灣廣場第三層開放式咖啡店B</ADR>
@@ -90410,15 +90392,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>91</DIST>
-      <LICNO>2991815470</LICNO>
-      <SS>主廚小食</SS>
-      <ADR>新界青衣寮肚路6號長亨邨長亨商場 (前稱地下低層4樓)地下16號街市檔</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>91</DIST>
       <LICNO>2991815489</LICNO>
       <SS>GELATO COMBO LIMITED</SS>
       <ADR>新界葵涌大連排道144-150號金豐工業大廈 第一座21樓C室A部份</ADR>
@@ -96814,15 +96787,6 @@
       <ADR>九龍牛頭角道77 號 淘大花園商場第一期 地下27至30號鋪部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-16</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951805158</LICNO>
-      <SS>燒賣皇后</SS>
-      <ADR>九龍牛頭角牛頭角道77號淘大商場第三期地下G276A鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -131329,15 +131293,6 @@
       <ADR>新界沙田博泉街水泉澳邨水泉澳商場水泉澳(萬有)街市 1樓MS45A及MS46檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-10-09</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>97</DIST>
-      <LICNO>3697802797</LICNO>
-      <SS>大將軍</SS>
-      <ADR>新界沙田馬鞍山恒信街2號富安花園商場地下18F鋪部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>

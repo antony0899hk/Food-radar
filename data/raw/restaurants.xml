@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-25</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-26</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -1848,15 +1848,6 @@
       <ADR>香港堅尼地城厚和街38號持平大廈地下C及D號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-29</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218802210</LICNO>
-      <SS>Cut Lab</SS>
-      <ADR>香港中環雲咸街43-55號余悅禮行 地下低層及地下(部分)</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -9039,15 +9030,6 @@
       <ADR>香港中環雪廠街24-30號順豪商業大廈地下</ADR>
       <INFO>#F#G</INFO>
       <EXPDATE>2027-12-16</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218819133</LICNO>
-      <SS>韓魂</SS>
-      <ADR>香港堅尼地城卑路乍街84號IMPERIAL KENNEDY  SHOPPING ARCADE 1樓11鋪</ADR>
-      <INFO>#G</INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -48427,15 +48409,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>11</DIST>
-      <LICNO>2211808671</LICNO>
-      <SS>地茂冰室小廚</SS>
-      <ADR>香港西灣河街142-144號 海順大廈地下B鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>11</DIST>
       <LICNO>2211808680</LICNO>
       <SS>天藍</SS>
       <ADR>香港北角北角邨里1號北角匯東座3樓301號舖</ADR>
@@ -61419,15 +61392,6 @@
       <ADR>九龍尖沙咀東麼地道75號南洋中心地下7-8號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-22</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>61</DIST>
-      <LICNO>2261810381</LICNO>
-      <SS>功夫點心</SS>
-      <ADR>九龍砵蘭街10,10A,12,14&amp;16號宜發大廈地下 A, B&amp;C舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -74982,15 +74946,6 @@
       <ADR>九龍長沙灣長義街9號D2 PLACE 3樓301鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>63</DIST>
-      <LICNO>2263809105</LICNO>
-      <SS>好品餐廳</SS>
-      <ADR>九龍深水埗福華街126號地下B鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -128496,15 +128451,6 @@
       <ADR>新界屯門湖翠路1號蝴蝶邨商業綜合大樓地下 街市M401號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-12</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>93</DIST>
-      <LICNO>3193802679</LICNO>
-      <SS>蝴蝶美食</SS>
-      <ADR>新界屯門湖翠路1號蝴蝶邨商業綜合大樓(又稱蝴蝶廣場)地下 (又稱L1)街市M403號檔</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-26</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
