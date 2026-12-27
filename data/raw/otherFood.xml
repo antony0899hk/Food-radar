@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-26</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-27</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -3682,15 +3682,6 @@
       <ADR>九龍黃大仙橫頭磡聯合道198號樂富廣場B區高層地下2樓 U210,U211&amp;U213(B部分)</ADR>
       <INFO></INFO>
       <EXPDATE>2027-04-13</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FB</TYPE>
-      <DIST>53</DIST>
-      <LICNO>2153800238</LICNO>
-      <SS>樂天</SS>
-      <ADR>九龍新蒲崗大有街3號萬廸廣場地下A舖次要部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FB</TYPE>
@@ -42854,15 +42845,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>62</DIST>
-      <LICNO>2962808731</LICNO>
-      <SS>路邊海南雞</SS>
-      <ADR>九龍旺角弼街62號地下B鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>62</DIST>
       <LICNO>2962808740</LICNO>
       <SS>林香檸</SS>
       <ADR>九龍旺角彌敦道625及639雅蘭中心地下牌照範圍1</ADR>
@@ -79223,15 +79205,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
-      <LICNO>2992809618</LICNO>
-      <SS>NuttieB</SS>
-      <ADR>新界荃灣柴灣角街77號致利工業大廈23樓A室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
       <LICNO>2992809627</LICNO>
       <SS>瑞信88有限公司</SS>
       <ADR>新界荃灣白田壩街53-61號華偉工業大廈16樓22室</ADR>
@@ -88435,15 +88408,6 @@
       <ADR>新界葵涌葵德街16-26號金德工業大廈2座9樓912室</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-22</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>91</DIST>
-      <LICNO>2991812824</LICNO>
-      <SS>沒有記錄</SS>
-      <ADR>新界葵涌華星街8號華達工業中心A座6樓12室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -98704,15 +98668,6 @@
       <ADR>九龍九龍灣宏照道25號源發工業大廈地下3A1號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-11</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951810154</LICNO>
-      <SS>N M</SS>
-      <ADR>九龍觀塘觀塘道396號毅力工業中心9樓C室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -120857,15 +120812,6 @@
     <LP>
       <TYPE>FP</TYPE>
       <DIST>94</DIST>
-      <LICNO>3694001384</LICNO>
-      <SS>嘉湖吉吉燒</SS>
-      <ADR>新界元朗天水圍丈量約份第126約地段第74號 天慈路側</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>94</DIST>
       <LICNO>3694001393</LICNO>
       <SS>裕發肉食店</SS>
       <ADR>新界元朗屏會街9號同發大廈地下16-B1舖</ADR>
@@ -132283,15 +132229,6 @@
       <ADR>新界沙田白石角香港科學園12W 大樓 第三期地下S071, S076 及 S077號鋪部份</ADR>
       <INFO>#R</INFO>
       <EXPDATE>2027-12-23</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>97</DIST>
-      <LICNO>3697804641</LICNO>
-      <SS>洪記水產</SS>
-      <ADR>新界沙田穗禾路13號 穗禾苑商業/停車場大樓(又名穗禾商業中心)地下5號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-27</EXPDATE>
     </LP>
     <LP>
       <TYPE>FP</TYPE>
