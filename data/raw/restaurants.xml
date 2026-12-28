@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-27</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-28</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -3495,15 +3495,6 @@
       <ADR>香港中環蘇杭街62號及皇后大道中237號太興中心第一座地下 低層及地下A鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218808175</LICNO>
-      <SS>BEN哥米線</SS>
-      <ADR>香港高街43號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -30571,15 +30562,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>95</DIST>
-      <LICNO>2295802170</LICNO>
-      <SS>永利清湯腩</SS>
-      <ADR>新界大埔太和路 翠怡花園B座地下15號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>95</DIST>
       <LICNO>2295802222</LICNO>
       <SS>豪宴薈</SS>
       <ADR>新界大埔安邦路6號大埔超級城D區第1層674-678號鋪</ADR>
@@ -30684,15 +30666,6 @@
       <ADR>新界大埔超級城A區2樓076-082及鋪外座位</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-26</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>95</DIST>
-      <LICNO>2295802471</LICNO>
-      <SS>豪宴皇宮</SS>
-      <ADR>新界大埔寶湖道1號富盈門商業區的1樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -76183,15 +76156,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>12</DIST>
-      <LICNO>2211801041</LICNO>
-      <SS>順豐排骨麵</SS>
-      <ADR>香港天后電器道81號發昌大廈地下L鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>12</DIST>
       <LICNO>2211801263</LICNO>
       <SS>青雪商店</SS>
       <ADR>香港北角電氣道13至41號凱旋大廈地下L鋪(B部份)及L1鋪 (B部份)</ADR>
@@ -81192,15 +81156,6 @@
       <ADR>香港灣仔莊士敦道60A-66號地下1A鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>12</DIST>
-      <LICNO>2212814668</LICNO>
-      <SS>狸小路</SS>
-      <ADR>香港銅鑼灣禮頓道128-138號 希雲大廈地下4及5號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -96721,15 +96676,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>98</DIST>
-      <LICNO>2298000067</LICNO>
-      <SS>金輝海鮮菜館</SS>
-      <ADR>新界西貢西貢海傍街39號地下及鋪前露天茶座</ADR>
-      <INFO>#A</INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>98</DIST>
       <LICNO>2298000100</LICNO>
       <SS>大家樂</SS>
       <ADR>新界西貢 將軍澳 翠林邨購物商場 第四及五層108號鋪</ADR>
@@ -96816,15 +96762,6 @@
       <ADR>新界西貢 將軍澳毓雅里7號 富麗花園地下6號鋪</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-07</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>98</DIST>
-      <LICNO>2298000678</LICNO>
-      <SS>米珈琲</SS>
-      <ADR>新界西貢 西貢大街三號地下</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -111103,15 +111040,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>53</DIST>
-      <LICNO>2253800895</LICNO>
-      <SS>聯合興食館</SS>
-      <ADR>九龍橫頭磡富茂街3號富茂街街市熟食檔4號</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>53</DIST>
       <LICNO>2253800947</LICNO>
       <SS>聚寶海南雞特色小廚</SS>
       <ADR>九龍黃大仙康強街13號地下</ADR>
@@ -121971,15 +121899,6 @@
       <ADR>九龍紅磡德民街2-4、8-16、20-26、30-34及 34A-34E號及船澳街99、99A、99B、 99D-99F、99H、99J及101-109號 紅磡商場地下3號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-01</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>52</DIST>
-      <LICNO>3952804920</LICNO>
-      <SS>聰嫂私房甜品</SS>
-      <ADR>九龍紅磡德豐街8號黃埔花園第9期地下15號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>

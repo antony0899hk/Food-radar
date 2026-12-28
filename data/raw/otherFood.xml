@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2026-12-27</GENERATION_DATE>
+  <GENERATION_DATE>2026-12-28</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="CL">綜合食物店牌照</CODE>
@@ -11480,15 +11480,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>18</DIST>
-      <LICNO>2918809458</LICNO>
-      <SS>(沒有記錄)</SS>
-      <ADR>香港西環卑路乍街163號聚賢逸居地下5號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>18</DIST>
       <LICNO>2918809467</LICNO>
       <SS>好叉好味</SS>
       <ADR>香港上環禧利街14號地下</ADR>
@@ -12340,15 +12331,6 @@
       <ADR>香港域多利道64號 廣基工廠大廈2樓A室及B室部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-26</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2918811048</LICNO>
-      <SS>一點心</SS>
-      <ADR>香港中環擺花街44及44A號 祥暉大廈地下1及2號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -16426,15 +16408,6 @@
       <ADR>九龍浙江街25A號寶德大廈地下12號鋪(右部份)</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-23</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>52</DIST>
-      <LICNO>2952807090</LICNO>
-      <SS>芙蓉德</SS>
-      <ADR>九龍何文田何文田村何文田廣場地下街市S6號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -60260,15 +60233,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>61</DIST>
-      <LICNO>2961245063</LICNO>
-      <SS>Begnas-Kitchen</SS>
-      <ADR>九龍上海街383號地下A4舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>61</DIST>
       <LICNO>2961268189</LICNO>
       <SS>百老匯電影中心</SS>
       <ADR>九龍油麻地眾坊街3號 駿發花園第二期地下 戲院大堂(部份)</ADR>
@@ -79790,15 +79754,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>92</DIST>
-      <LICNO>2992810454</LICNO>
-      <SS>茶咖</SS>
-      <ADR>新界荃灣荃灣市地段第326號荃灣廣場第三層開放式咖啡店B</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>92</DIST>
       <LICNO>2992810463</LICNO>
       <SS>有魚燒烤</SS>
       <ADR>新界荃灣曹公街28號榮安樓地下B2鋪</ADR>
@@ -94784,15 +94739,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>98</DIST>
-      <LICNO>4998808545</LICNO>
-      <SS>譚大叔燒鵝</SS>
-      <ADR>新界西貢西貢海傍廣場2號金寶閣地下1號鋪後面部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>98</DIST>
       <LICNO>4998808554</LICNO>
       <SS>沒有記錄</SS>
       <ADR>新界西貢將軍澳 常寧路 厚德邨 TKO GATEWAY 東翼地下 EF23號舖</ADR>
@@ -99937,15 +99883,6 @@
       <ADR>九龍九龍灣德福廣場二期第五層501B號舖5號檔</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-23</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>51</DIST>
-      <LICNO>2951812530</LICNO>
-      <SS>Coco Espresso</SS>
-      <ADR>九龍九龍灣常悅道21號EASTMARK地下4號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -108131,15 +108068,6 @@
     <LP>
       <TYPE>FF</TYPE>
       <DIST>17</DIST>
-      <LICNO>2917803860</LICNO>
-      <SS>大池記</SS>
-      <ADR>香港大嶼山東涌 逸東邨街市地下84號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>17</DIST>
       <LICNO>2917803879</LICNO>
       <SS>European Touch</SS>
       <ADR>香港大嶼山愉景灣愉景灣廣場C座 1樓154-156號舖A部份</ADR>
@@ -108406,15 +108334,6 @@
       <ADR>香港大嶼山赤鱲角 香港國際機場一號客運大樓中央大堂 第5層樓5Z508A &amp; 5Z508B號單位</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-27</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FF</TYPE>
-      <DIST>17</DIST>
-      <LICNO>2917804289</LICNO>
-      <SS>鮨の苑</SS>
-      <ADR>香港大嶼山東涌健東路1號 映灣園映灣薈平台1樓11號鋪</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FF</TYPE>
@@ -116105,15 +116024,6 @@
     <LP>
       <TYPE>FG</TYPE>
       <DIST>12</DIST>
-      <LICNO>3212800901</LICNO>
-      <SS>天仁茗茶</SS>
-      <ADR>香港銅鑼灣波斯富街29號 東南大廈地下A2號舖次要部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FG</TYPE>
-      <DIST>12</DIST>
       <LICNO>3212800910</LICNO>
       <SS>(沒有記錄)</SS>
       <ADR>香港銅鑼灣白沙道20號地下次要部份</ADR>
@@ -116758,15 +116668,6 @@
       <ADR>新界葵涌石建街17至23號建興工業大廈 17樓B室B部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-05-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FG</TYPE>
-      <DIST>91</DIST>
-      <LICNO>3291800315</LICNO>
-      <SS>LE SALON DE THE-HK</SS>
-      <ADR>新界葵涌葵榮路40-44號任合興工業大廈A座9樓2號室</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FG</TYPE>
@@ -132998,15 +132899,6 @@
     <LP>
       <TYPE>FP</TYPE>
       <DIST>97</DIST>
-      <LICNO>3697805990</LICNO>
-      <SS>二妹姐鮮魚</SS>
-      <ADR>新界沙田碩門邨第2期碩門商場街市地下31及32號檔</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>97</DIST>
       <LICNO>3697806009</LICNO>
       <SS>鮮味市場</SS>
       <ADR>新界沙田乙明邨街9號乙明邨街市地下 12-15 &amp; 32-35號鋪部份</ADR>
@@ -141134,24 +141026,6 @@
     <LP>
       <TYPE>FP</TYPE>
       <DIST>98</DIST>
-      <LICNO>4698803024</LICNO>
-      <SS>華鵬鮮肉</SS>
-      <ADR>新界西貢將軍澳 唐明街1號  富康花園商場 地下 90號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>98</DIST>
-      <LICNO>4698803033</LICNO>
-      <SS>佳寶食品超級市場</SS>
-      <ADR>新界西貢將軍澳培成里 10 號明德邨明德商場地下 16 號舖部份</ADR>
-      <INFO>#R#S</INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FP</TYPE>
-      <DIST>98</DIST>
       <LICNO>4698803042</LICNO>
       <SS>興隆海鮮</SS>
       <ADR>新界將軍澳翠琳路11號翠林邨翠林商場翠林街市2樓W25號舖</ADR>
@@ -148690,15 +148564,6 @@
       <ADR>新界西貢將軍澳 唐明街1號  富康花園商場 地下 88號鋪A部份</ADR>
       <INFO></INFO>
       <EXPDATE>2027-03-18</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>FS</TYPE>
-      <DIST>98</DIST>
-      <LICNO>4598800592</LICNO>
-      <SS>譚大叔燒鵝</SS>
-      <ADR>新界西貢西貢海傍廣場2號金寶閣地下1號鋪前面部份</ADR>
-      <INFO></INFO>
-      <EXPDATE>2026-12-28</EXPDATE>
     </LP>
     <LP>
       <TYPE>FS</TYPE>
