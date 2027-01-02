@@ -1,6 +1,6 @@
 <DATA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <DEPARTMENT>食物環境衞生署</DEPARTMENT>
-  <GENERATION_DATE>2027-01-01</GENERATION_DATE>
+  <GENERATION_DATE>2027-01-02</GENERATION_DATE>
   <LINK>http://www.fehd.gov.hk</LINK>
   <TYPE_CODE>
     <CODE ID="RL">普通食肆牌照</CODE>
@@ -4395,15 +4395,6 @@
       <ADR>香港西環加多近街67號先施西環大廈地下G16號舖</ADR>
       <INFO>#F</INFO>
       <EXPDATE>2027-11-20</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>18</DIST>
-      <LICNO>2218810622</LICNO>
-      <SS>大池記美食</SS>
-      <ADR>香港西營盤正街1,3,5及7號寶豐大廈地下2號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -32146,15 +32137,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>95</DIST>
-      <LICNO>3895804454</LICNO>
-      <SS>元帥麵館</SS>
-      <ADR>新界大埔海映路8號GO PARK 2,地下低層LG07號舖</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>95</DIST>
       <LICNO>3895804472</LICNO>
       <SS>沒有記錄</SS>
       <ADR>新界大埔西沙海映路9號GO PARK地下G18號鋪</ADR>
@@ -46425,15 +46407,6 @@
       <ADR>香港筲箕灣筲箕灣東大街28-40A號東興大廈地下8及9號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-11-27</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>11</DIST>
-      <LICNO>2211803676</LICNO>
-      <SS>KAKI</SS>
-      <ADR>香港海灣街39、41及43號及 糖廠街29、31及33號地下及店前路面的露天座位</ADR>
-      <INFO>#A#G#H</INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -78748,15 +78721,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>12</DIST>
-      <LICNO>2212805864</LICNO>
-      <SS>峰壽司</SS>
-      <ADR>香港銅鑼灣告士打道311號皇室大廈4樓405鋪</ADR>
-      <INFO>#G#H</INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>12</DIST>
       <LICNO>2212805882</LICNO>
       <SS>AL Dente</SS>
       <ADR>香港灣仔港灣道23號鷹君中心1樓 102至105號鋪及鋪前露天座位1及2</ADR>
@@ -84522,15 +84486,6 @@
       <ADR>香港耀華街38號 ZING!地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-27</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>12</DIST>
-      <LICNO>2212821101</LICNO>
-      <SS>夢日茶餐廳</SS>
-      <ADR>香港灣仔謝斐道118號 樂居樓地下A鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>RL</TYPE>
@@ -105163,15 +105118,6 @@
     <LP>
       <TYPE>RL</TYPE>
       <DIST>51</DIST>
-      <LICNO>2251808655</LICNO>
-      <SS>靖壽司</SS>
-      <ADR>九龍觀塘偉業街93號17樓</ADR>
-      <INFO>#F#G#H</INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RL</TYPE>
-      <DIST>51</DIST>
       <LICNO>2251808664</LICNO>
       <SS>百芳池上便當</SS>
       <ADR>九龍觀塘協和街33號 商業大樓,目前被稱為裕民坊凱滙 二樓208, 209, 210 及211號舖</ADR>
@@ -115779,15 +115725,6 @@
       <ADR>香港西營盤第一街5號地下A2號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-04</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>18</DIST>
-      <LICNO>3118807356</LICNO>
-      <SS>Chrono</SS>
-      <ADR>香港中環蘭桂坊8-11號昌隆商業大廈2樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
@@ -132163,15 +132100,6 @@
     <LP>
       <TYPE>RR</TYPE>
       <DIST>62</DIST>
-      <LICNO>3962807454</LICNO>
-      <SS>唂咕</SS>
-      <ADR>九龍旺角山東街32B號 U CORNER 1樓1-3號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>62</DIST>
       <LICNO>3962807463</LICNO>
       <SS>樂士地</SS>
       <ADR>九龍旺角黑布街74-76號地下2 &amp; 3B鋪</ADR>
@@ -134319,15 +134247,6 @@
       <ADR>香港鰂魚涌康山道2號康怡廣場(南)4樓49號舖</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-21</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>11</DIST>
-      <LICNO>3911805137</LICNO>
-      <SS>沛</SS>
-      <ADR>香港北角寶馬山道45號賽西湖商場11號鋪</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>
@@ -144030,15 +143949,6 @@
       <ADR>香港大坑書館街22號地下</ADR>
       <INFO></INFO>
       <EXPDATE>2027-12-23</EXPDATE>
-    </LP>
-    <LP>
-      <TYPE>RR</TYPE>
-      <DIST>12</DIST>
-      <LICNO>3112803538</LICNO>
-      <SS>@HOME</SS>
-      <ADR>香港銅鑼灣怡和街2-6號英光大廈6樓</ADR>
-      <INFO></INFO>
-      <EXPDATE>2027-01-02</EXPDATE>
     </LP>
     <LP>
       <TYPE>RR</TYPE>

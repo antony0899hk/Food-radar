@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2027-01-01T08:36:49.768Z",
+  "fetchedAt": "2027-01-02T07:56:35.297Z",
   "sources": {
     "restaurants": {
       "url": "https://www.fehd.gov.hk/tc_chi/licensing/license/text/LP_Restaurants_TC.XML",
-      "bytes": 4436802,
-      "sha256": "039c812fec119ca2950cded561f865e9a233c446745a98f2da0208015610b710"
+      "bytes": 4434312,
+      "sha256": "8f99f6f0fadb6eddc839f70a78b3803d5522904a228ff60dff79d513f9ee8fbc"
     },
     "otherFood": {
       "url": "https://www.fehd.gov.hk/tc_chi/licensing/license/text/LP_OtherFood_TC.XML",
-      "bytes": 4328122,
-      "sha256": "5c476aa96a3f6b797084740e90ee2950c517c82394e193c00720eba095e932c9"
+      "bytes": 4323645,
+      "sha256": "54cf70d95a53841a6a230bcb6a2d16d4b03f3b77a50f0ddc96ed26bbeee94d51"
     }
   },
   "parsed": {
-    "restaurants": 17368,
-    "restaurantsWithShopSign": 17368,
-    "otherFood": 16580
+    "restaurants": 17358,
+    "restaurantsWithShopSign": 17358,
+    "otherFood": 16563
   }
 }
